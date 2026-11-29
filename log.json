@@ -2283,5 +2283,70 @@
     "note": "Oldest same-niche listing with <5 views not rewritten (4600358707 caregiver binder skipped again: flooded). Viewed competitors: 4345992822 348v/12fav, 4600189072 169v, 4539620147 164v/8fav, 4502034755 65v, 4417468268 152v/13fav (home safety). Replaced generic tags (home safety, senior safety, aging parent, grab bar checklist, senior living plan, caregiver checklist, elder care planner). Price unchanged."
    }
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "listing_id": 4628103824,
+  "title": "Medicare Email Templates, Medicare Agent Email Scripts, Insurance Agent Email Templates, AEP Turning 65 Client Follow Up, Word PDF",
+  "price": 14.99,
+  "niche": "medicare agents - client email templates (sibling of agent scripts/social posts; agent line + Medigap calc are the only lines with views)",
+  "keyword": "medicare email templates",
+  "total_results": 3,
+  "best_competitor_views": 165,
+  "competitors_note": "medicare email templates (3): 4416413927 100 Medicare Email Templates 165v/9fav $0.99 (63326888, 17p PDF only, taxonomy 343); 4499389246 Insurance Agent AI Prompts 50v/5fav $18 (65830832); 4596903306 custom AEP posts 13v $49. Related 'insurance agent email templates' (35): 1475074076 recruiting drip 395v/31fav $22; 4544907349 66 templates 176v/11fav $14.97; 4491181709 life nurture 71v/4fav $5.99. Rejected: medicare cost calculator (28, crowded incl. ours), turning 65 medicare checklist (64, nearly all 0-view), insurance agent commission tracker (143, dozens of new 0-view), medicare binder (149), medicare guide (458), plan g vs plan n (0), medicare seminar presentation (0), medicare late enrollment penalty calculator (3, all 0-3 views), insurance agent crm spreadsheet (63), chargeback tracker (32, low views).",
+  "product_note": "60 emails in 11 sequences (A-K) + 15 texts + 20 subject lines + compliance page (opt-out per 42 CFR 422.2264, TPMO disclaimer placeholder, SOA, 12-month permission); DOCX + 44p PDF + TXT; Email Calendar & Client Tracker xlsx BLANK+SAMPLE (IEP calc incl. born-on-1st, permission expiry, status CF). 9 images. Taxonomy 343.",
+  "gumroad_url": "https://korichii.gumroad.com/l/ddzvc",
+  "yesterday_views": {
+   "4627409455": {
+    "views": 0,
+    "fav": 0
+   },
+   "4626694019": {
+    "views": 1,
+    "fav": 0
+   },
+   "4626022725": {
+    "views": 0,
+    "fav": 0
+   },
+   "4625267986": {
+    "views": 2,
+    "fav": 0
+   },
+   "4624466465": {
+    "views": 1,
+    "fav": 0
+   },
+   "4623696408": {
+    "views": 0,
+    "fav": 0
+   }
+  },
+  "feedback_note": "Best performers: 4614670613 Medigap vs MA calc 108v; 4607917182 agent toolkit 32v; 4606213566 plan comparison 23v; 4615464135 agent cheat sheet 21v; 4611072459 Medicaid planning 14v. 7+ days at 0 views: 4621601378 hospital bill negotiation, 4620833226 medicare appeal (do not repeat those keywords). Sales check: no new Etsy receipts or Gumroad sales in last 24h."
+ },
+ {
+  "date": "2026-11-29",
+  "platform": "gumroad",
+  "id": "lIjmQATvHkhu3yTivKJjNw==",
+  "short_url": "https://korichii.gumroad.com/l/ddzvc",
+  "price": 16.99,
+  "title_hint": "Medicare Email Templates for Agents"
+ },
+ {
+  "date": "2026-11-29",
+  "rewrites": [
+   {
+    "listing_id": 4600358707,
+    "keyword": "caregiver communication log",
+    "total_results": 250,
+    "related_keyword": "caregiver binder printable (7867, flooded); home care aide log (270)",
+    "old_title": "Caregiver Binder Printable for Aging Parent | Emergency Info Sheet, Medication Chart, Daily Care Log, Appointment Notes | Letter A4",
+    "new_title": "Caregiver Communication Log, Family Caregiver Binder Printable, Daily Care Log, Shift Handoff Notes, Medication Chart, Emergency Info PDF",
+    "views_before": 0,
+    "favorites_before": 0,
+    "tags_changed": true,
+    "note": "Oldest same-niche listing with <5 views not rewritten. competitors on 'caregiver communication log': 1200326369 938v/22fav, 1773816476 205v/4fav, 4509844620 151v/11fav, 4464211736 123v/7fav."
+   }
+  ]
  }
 ]
