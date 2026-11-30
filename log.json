@@ -2348,5 +2348,78 @@
     "note": "Oldest same-niche listing with <5 views not rewritten. competitors on 'caregiver communication log': 1200326369 938v/22fav, 1773816476 205v/4fav, 4509844620 151v/11fav, 4464211736 123v/7fav."
    }
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "listing_id": 4628826004,
+  "title": "Hospice Recertification Tracker, Hospice Benefit Period Calculator, Face to Face Encounter, Hospice Case Manager Spreadsheet, Excel",
+  "price": 14.99,
+  "niche": "Medicare hospice benefit paperwork for hospice RN case managers (Medicare consumer + agent keywords now flooded or already ours; hospice paperwork has proven demand and few spreadsheet competitors)",
+  "keyword": "hospice recertification",
+  "total_results": 43,
+  "best_competitor_views": 10739,
+  "competitors_note": "hospice recertification (43): 1432898815 assessment/recert checklist 10739v/166fav $2.50 (41751802); 4319908518 Recert & Assessment checklist 3179v/97fav DKK35 (46501555); 4392894738 Documentation Toolkit recert+FTF 2850v/47fav $15.99 (62666353); 1631000010 2785v $2.99 (40559438); 1640271454 1453v; 4557817700 1427v $4.99 (50149700); 4323300523 1439v $40; 4484056160 bundle 1175v/63fav $29.99 (61662195). 27 competitors with 50+ views, median price $14.99. All are PDF checklists/narratives/Canva; none calculates benefit periods, FTF windows or due dates. Also checked: medicare hospice eligibility (9, 1895v/146v/210v), hospice benefit period (2), hospice case manager spreadsheet (0). Rejected: hsa receipt tracker (102, ours exists), final expense scripts (14, max 18v), medicare supplement comparison chart (0), medical expense deduction tracker (106, ours exists), medicare advantage open enrollment (57, AEP flood incl. ours), medicare agent business plan (1), medicare agent training (30; AHIP trademark), aep tracker (20, ours x4), working past 65 medicare (4, max 21v), medicare savings program (6, max 30v), medicare guide printable (148, broad), medicare scam (21, max 41v), scam protection for seniors (211, flooded), medicare study guide (71, AHIP), medicare supplement guide (12, max 44v), medicare telesales script (8, ours exists), hospice nurse cheat sheet (115, clinical/scales copyrighted), home health nurse cheat sheet (203, OASIS).",
+  "product_note": "xlsx BLANK+SAMPLE (12 patients): Caseload 60 rows (benefit period calc incl. transfers, recert window -15, FTF window -30..-1 for period 3+, NOE +5, initial assess +2, comp/HOPE Adm +5, HUV1 6-15, HUV2 16-30, comp update/IDG +15, aide sup +14, flags + Next actions), Dashboard + 8-week chart, Decline Log 300 + Decline Trend charts, Settings with CFR sources. 9-page PDF Letter+A4. Rules verified on ecfr.gov (418.21/.22/.24/.26/.28/.54/.56/.76) and CMS HOPE Guidance Manual v1.03 + HOPE FAQ on 2026-11-30. 9 images. Taxonomy 12476.",
+  "gumroad_url": "https://korichii.gumroad.com/l/xchike",
+  "yesterday_views": {
+   "4628103824": {
+    "views": 0,
+    "fav": 0
+   },
+   "4627409455": {
+    "views": 0,
+    "fav": 0
+   },
+   "4626694019": {
+    "views": 1,
+    "fav": 0
+   },
+   "4626022725": {
+    "views": 0,
+    "fav": 0
+   },
+   "4625267986": {
+    "views": 2,
+    "fav": 0
+   },
+   "4624466465": {
+    "views": 1,
+    "fav": 0
+   },
+   "4623696408": {
+    "views": 0,
+    "fav": 0
+   },
+   "4622330604": {
+    "views": 4,
+    "fav": 0
+   }
+  },
+  "feedback_note": "4623696408 Part D cost calculator at 0 views after 7 days (do not repeat 'medicare part d cost calculator'). Agent line (cheat sheet/planner/lead tracker/intake/marketing kit/FB posts/emails) all 0-2 views in first week. Sales check: no new Etsy receipts (only receipt 4219066822 from Oct) and no Gumroad sales in last 24h."
+ },
+ {
+  "date": "2026-11-30",
+  "platform": "gumroad",
+  "id": "HrSVwq_yCb3XLGZ7x9vEWQ==",
+  "short_url": "https://korichii.gumroad.com/l/xchike",
+  "price": 16.99,
+  "title_hint": "Hospice Recertification Tracker"
+ },
+ {
+  "date": "2026-11-30",
+  "rewrites": [
+   {
+    "listing_id": 4602135045,
+    "keyword": "respite care binder",
+    "total_results": 299,
+    "related_keyword": "caregiver instructions printable (400)",
+    "old_title": "Backup Caregiver Handover Kit Printable, Respite Care Instructions for Aging Parent, Caregiver Daily Log & Routine Planner",
+    "new_title": "Respite Care Binder Printable, Backup Caregiver Instructions, Caregiver Handoff Sheet for Aging Parent, Elderly Parent Daily Care Log PDF",
+    "views_before": 1,
+    "favorites_before": 0,
+    "tags_changed": true,
+    "note": "Oldest same-niche (aging parent/senior paperwork) listing with <5 views not rewritten (4600359551 shared care planner has 5 views, skipped). Viewed competitors: 1865124826 815v/31fav, 4561073698 610v/29fav, 4571777196 193v, 4546589916 131v, 4534714914 88v, 4555800119 47v (different shops); phrases respite care binder, caregiver handoff, backup caregiver instructions."
+   }
+  ]
  }
 ]
