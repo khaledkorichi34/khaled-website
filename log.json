@@ -2421,5 +2421,83 @@
     "note": "Oldest same-niche (aging parent/senior paperwork) listing with <5 views not rewritten (4600359551 shared care planner has 5 views, skipped). Viewed competitors: 1865124826 815v/31fav, 4561073698 610v/29fav, 4571777196 193v, 4546589916 131v, 4534714914 88v, 4555800119 47v (different shops); phrases respite care binder, caregiver handoff, backup caregiver instructions."
    }
   ]
+ },
+ {
+  "date": "2026-12-01",
+  "listing_id": 4629620184,
+  "title": "Insurance Agent Expense Tracker, Insurance Agent Commission Tracker, 1099 Tax Spreadsheet, Mileage Log, Schedule C, Excel Google Sheets",
+  "price": 14.99,
+  "niche": "1099 insurance agents - tax-season bookkeeping (bridges the agent line with views to the Dec 8+ tax window)",
+  "keyword": "insurance agent expense tracker",
+  "total_results": 21,
+  "best_competitor_views": 4591,
+  "taxonomy_id": 1874,
+  "competitors_note": "insurance agent expense tracker (21): 1465998735 Business Tracker Excel 4591v/85fav $18 & 1404274954 Google Sheets 3098v/80fav $17 & 1343878130 2663v $10 (all shop 38717846, 2-tab trackers); 4309406257 Income Expense Tracker 173v/2fav CAD49.98 (39667259, monthly P&L + charts); 4451037772 Final Expense Daily Tracker 90v $17 (46160422); 4627139485 Bookkeeping w/ tax set-aside 0v $24 (69181999). Viewed-competitor median ~$17 -> capped $14.99. Added what they lack: carrier 1099 check, Schedule C line per category, lead ROI, quarterly set-aside by IRS period, mileage, chargebacks, BLANK+SAMPLE, 6 printables Letter+A4, year-end checklist. Other keywords checked today: medicare supplement comparison (5, no proof), plan g vs plan n (0), medicare advantage comparison (60, ours+flooded), medicare supplement spreadsheet (0), medical expense tracker tax deduction (99), hsa receipt tracker (105), tax document checklist retirees (2, no proof), estate executor spreadsheet (720), qualified charitable distribution (1), roth conversion calculator (78), inherited ira rmd (9, 1 proof), retirement income tax planner (91), insurance agent commission tracker (147), insurance agent tax deductions (0), medicare book of business (18), insurance agent bookkeeping (96), 1099 agent expense tracker (69, realtor-dominated).",
+  "files": "ZIP: BLANK.xlsx, SAMPLE.xlsx (11 tabs, recalculated in LibreOffice, 0 errors), Printable_Pages US Letter + A4 (6 pages), Start_Here.pdf; 9 images",
+  "gumroad_url": "https://korichii.gumroad.com/l/jqfukp",
+  "yesterday_views": {
+   "4628826004": {
+    "views": 0,
+    "fav": 0
+   },
+   "4628103824": {
+    "views": 0,
+    "fav": 0
+   },
+   "4627409455": {
+    "views": 0,
+    "fav": 0
+   },
+   "4626694019": {
+    "views": 1,
+    "fav": 0
+   },
+   "4626022725": {
+    "views": 0,
+    "fav": 0
+   },
+   "4625267986": {
+    "views": 2,
+    "fav": 0
+   },
+   "4614670613": {
+    "views": 117,
+    "fav": 0
+   },
+   "4615464135": {
+    "views": 22,
+    "fav": 0
+   },
+   "4613884452": {
+    "views": 2,
+    "fav": 0
+   }
+  },
+  "sales_check": "No new sales in last 24h (Etsy receipts: only 4219066822 from Nov; Gumroad sales: none). Gumroad API OK."
+ },
+ {
+  "date": "2026-12-01",
+  "platform": "gumroad",
+  "id": "MOGu5KcfJM2QcRwifOlg9g==",
+  "short_url": "https://korichii.gumroad.com/l/jqfukp",
+  "price": 16.99,
+  "title_hint": "Insurance Agent Expense Tracker"
+ },
+ {
+  "date": "2026-12-01",
+  "rewrites": [
+   {
+    "listing_id": 4602160126,
+    "keyword": "dementia orientation board",
+    "total_results": 55,
+    "related_keyword": "daily orientation board (34); dementia signs for home (327)",
+    "old_title": "Large Print Daily Board for Seniors, Today Is Orientation Board, Home Reminder Signs & Cupboard Labels Printable",
+    "new_title": "Dementia Orientation Board Printable, Today Is Board for Seniors, Large Print Daily Calendar, Dementia Labels for Home, Memory Aid Signs",
+    "views_before": 0,
+    "favorites_before": 0,
+    "tags_changed": true,
+    "note": "Oldest same-niche (aging parent/senior) listing with <5 views not rewritten. Competitors: 4483828303 970v, 4562219591 432v, 4517764722 396v/12fav, 4612430913 116v, 4591952498 81v (different shops)."
+   }
+  ]
  }
 ]
