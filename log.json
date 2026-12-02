@@ -2499,5 +2499,87 @@
     "note": "Oldest same-niche (aging parent/senior) listing with <5 views not rewritten. Competitors: 4483828303 970v, 4562219591 432v, 4517764722 396v/12fav, 4612430913 116v, 4591952498 81v (different shops)."
    }
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "listing_id": 4630456614,
+  "title": "Homebound Documentation, Homebound Status Statements, Home Health Nurse Charting Templates, Medicare Homebound Criteria, PDF & Word",
+  "price": 14.99,
+  "niche": "Medicare home health clinician paperwork (sibling of hospice recert line; consumer/agent Medicare keywords flooded or already ours)",
+  "keyword": "homebound documentation",
+  "total_results": 29,
+  "best_competitor_views": 566,
+  "taxonomy_id": 343,
+  "competitors_note": "homebound documentation (29): 4409524298 SOC checklist 566v/20fav $9.99 (61662195, tax 343); 4558448214 SOC templates 522v/20fav $13.99 & 4558430133 doc bundle 343v $89.99 & 4548796305 52v (66952584 Home Health Made Easy, tax 205, PDF+Word phrase banks); 1695408086 Homebound Status/Medical Necessity 7p PDF 223v/12fav $9.99 (50767208); 4455901255 108v $1.99 (61662195); 4605418617 66v $60 (46501555); 4516521231 55v (63710588). Median of competitors with views = $14.99. Ours adds: 5-part formula, builder worksheet + filled SAMPLE, 61 phrases in 9 categories, 12 dx examples, weak vs strong rewrites, per-discipline guide, absence log, reassessment tracker, 15-pt audit checklist, pocket cards, Letter+A4+editable DOCX. Facts checked vs CMS BPM Ch.7 30.1.1 (Transmittal 265) + CMS MLN Home Health Services compliance tip. Other keywords checked today: medicare 101 presentation (0), medicare seminar (1), medicare agent business card (27, ours in it), medicare newsletter template (1), medicare binder (162, flooded 0-view), life and health insurance exam study guide (93, strong demand but outside niche), insurance agent referral card (213), medicare cheat sheet (69, ours + clinician sheets), skilled nursing documentation (230), medicare 100 day tracker (1, no proof), medicare abn guide (2), medicare agent commission tracker (19, 1 proof), home health recertification (31, qualifies - sibling candidate), medicare agent business plan (1), skilled need statements (6, one shop).",
+  "files": "ZIP: Start_Here.pdf, Homebound_Toolkit_US_Letter.pdf + A4 (15 pages each), Homebound_Phrase_Bank_EDITABLE.docx; 9 images",
+  "gumroad_url": "https://korichii.gumroad.com/l/tlwkrn",
+  "yesterday_views": {
+   "4629620184": {
+    "views": 0,
+    "fav": 0
+   },
+   "4628826004": {
+    "views": 0,
+    "fav": 0
+   },
+   "4628103824": {
+    "views": 0,
+    "fav": 0
+   },
+   "4627409455": {
+    "views": 0,
+    "fav": 0
+   },
+   "4626694019": {
+    "views": 1,
+    "fav": 0
+   },
+   "4625267986": {
+    "views": 2,
+    "fav": 0
+   },
+   "4614670613": {
+    "views": 117,
+    "fav": 0
+   },
+   "4615464135": {
+    "views": 22,
+    "fav": 0
+   },
+   "4620031296": {
+    "views": 9,
+    "fav": 0
+   },
+   "4611072459": {
+    "views": 14,
+    "fav": 0
+   }
+  },
+  "sales_check": "No new sales in last 24h (Etsy receipts: only 4219066822 from Nov; Gumroad sales: none). Gumroad API OK."
+ },
+ {
+  "date": "2026-12-02",
+  "platform": "gumroad",
+  "id": "Bq-5R3GThNuYELyy-p-4YA==",
+  "short_url": "https://korichii.gumroad.com/l/tlwkrn",
+  "price": 16.99,
+  "title_hint": "Homebound Documentation Toolkit"
+ },
+ {
+  "date": "2026-12-02",
+  "rewrites": [
+   {
+    "listing_id": 4603352834,
+    "keyword": "who to notify when someone dies",
+    "total_results": 43,
+    "related_keyword": "executor checklist (2179, flooded); what to do when someone dies checklist (255); death of a parent checklist (412)",
+    "old_title": "After a Parent Dies Checklist Printable, Executor Organizer, Death Notification Tracker, Estate Expenses Log & Family Task Planner",
+    "new_title": "Who to Notify When Someone Dies, After a Parent Dies Checklist Printable, Executor Checklist, Death Notification Log, Estate Expense Tracker",
+    "views_before": 1,
+    "favorites_before": 0,
+    "tags_changed": true,
+    "note": "Oldest same-niche (aging parent/senior paperwork) listing with <5 views not rewritten in last 30 days."
+   }
+  ]
  }
 ]
