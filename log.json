@@ -2581,5 +2581,96 @@
     "note": "Oldest same-niche (aging parent/senior paperwork) listing with <5 views not rewritten in last 30 days."
    }
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "listing_id": 4631264086,
+  "title": "Home Health Recertification Tracker, OASIS Recert Checklist, 60 Day Recert Log, Home Health Nurse Spreadsheet, Skilled Need Template",
+  "price": 9.99,
+  "niche": "Medicare home health clinician paperwork (sibling of homebound documentation 12-02 and hospice recert 11-30)",
+  "keyword": "home health recertification",
+  "total_results": 31,
+  "best_competitor_views": 1449,
+  "taxonomy_id": 343,
+  "competitors_note": "home health recertification (31): 4521531836 OASIS-E2 SOC/Recert/ROC bundle 1378v/31fav $19.99 (65607796, 1 PDF); 1734904610 OASIS-E2 recert cheat sheet 1254v/32fav $4.99 & 1395275453 field system 892v $9.97 (38610933); 4558448214 SOC templates 529v $13.99 (66952584); 4464056378 recert checklist 152v $2.99 (61662195); 4323300523 hospice bundle 1449v $40 (46501555); 4608257164 2-page deadline tracker PDF 4v $5.99 (68241541). All competitors are PDFs/templates; none has a caseload spreadsheet that computes day 56-60 windows. Price = median of home-health-recert competitors with 100+ views ($9.97) -> $9.99. Ours adds: xlsx caseload tracker (auto current period, window, 2nd 30-day period, ROC 48h, POC days outstanding, status colours, counts), 26-step checklist with %, orders log, BLANK+SAMPLE, 16-page PDF Letter+A4 (chart review, visit worksheets, goal review, skilled need builder, summary builder, filled SAMPLE, phrase bank, weak vs strong, recert vs discharge, calendar, final check, pocket cards), editable DOCX. Facts checked today vs 42 CFR 484.55(a),(b),(d), 484.60(c), 424.22(b) (law.cornell.edu); note the recert 'estimate of how much longer services will be required' requirement was removed effective 2019-01-01 (CR 11104) - not used. Other keywords checked today: irmaa appeal letter (2, no proof), medicare appeal letter (22, only 1 comp 50+ views, ours in it), home health visit note template (164, very high demand but >crowded), turning 65 medicare checklist (68, ours in it, 661/198/103v), home health discharge summary (13, proof weak/off-topic), hospice admission checklist (51, strong demand 1k-11k views but prices $3-7; sibling candidate), medicare summary notice tracker (2, no proof), oasis recertification (19, same comps), home health nurse organizer (226).",
+  "files": "ZIP: Start_Here.pdf, Recert_Tracker_BLANK.xlsx, Recert_Tracker_SAMPLE.xlsx, Recert_Toolkit_US_Letter.pdf + A4 (16 pages each), Recert_Summary_and_Phrase_Bank_EDITABLE.docx; 9 images",
+  "gumroad_url": "https://korichii.gumroad.com/l/mzbhik",
+  "yesterday_views": {
+   "4630456614": {
+    "views": 0,
+    "fav": 0
+   },
+   "4629620184": {
+    "views": 0,
+    "fav": 0
+   },
+   "4628826004": {
+    "views": 0,
+    "fav": 0
+   },
+   "4628103824": {
+    "views": 0,
+    "fav": 0
+   },
+   "4627409455": {
+    "views": 1,
+    "fav": 0
+   },
+   "4626694019": {
+    "views": 1,
+    "fav": 0
+   },
+   "4625267986": {
+    "views": 2,
+    "fav": 0
+   },
+   "4614670613": {
+    "views": 117,
+    "fav": 0
+   },
+   "4615464135": {
+    "views": 22,
+    "fav": 0
+   },
+   "4620031296": {
+    "views": 9,
+    "fav": 0
+   },
+   "4611072459": {
+    "views": 15,
+    "fav": 0
+   },
+   "4623696408": {
+    "views": 0,
+    "fav": 0
+   }
+  },
+  "feedback_note": "Part D cost calculator 4623696408 still 0 views after 10 days -> do not repeat 'medicare part d cost calculator'.",
+  "sales_check": "No new sales in last 24h (Etsy receipts: only 4219066822 from Nov; Gumroad sales: none). Gumroad API OK. Gemini not used."
+ },
+ {
+  "date": "2026-12-03",
+  "platform": "gumroad",
+  "id": "ZqcX4eh0p4ZX3D9wJuQJEg==",
+  "short_url": "https://korichii.gumroad.com/l/mzbhik",
+  "price": 11.99,
+  "title_hint": "Home Health Recertification Tracker & Toolkit"
+ },
+ {
+  "date": "2026-12-03",
+  "rewrites": [
+   {
+    "listing_id": 4616259410,
+    "keyword": "medicare agent planner",
+    "total_results": 52,
+    "related_keyword": "insurance agent planner (260); insurance agent crm / aep tracker phrases from competitor titles",
+    "old_title": "Medicare Agent Planner 2027, AEP Planner, Insurance Agent Planner Printable, Book of Business & Commission Tracker, Excel Google Sheets",
+    "new_title": "Medicare Agent Planner 2027, Insurance Agent Planner, AEP Tracker Spreadsheet, Insurance Agent CRM, Turning 65 Lead Tracker, Commission Log",
+    "views_before": 1,
+    "favorites_before": 0,
+    "tags_changed": true,
+    "note": "Oldest same-niche (Medicare/agent) listing with <5 views not rewritten in last 30 days; earlier ones were all rewritten 11-11..11-24."
+   }
+  ]
  }
 ]
