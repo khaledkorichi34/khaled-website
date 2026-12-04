@@ -2672,5 +2672,83 @@
     "note": "Oldest same-niche (Medicare/agent) listing with <5 views not rewritten in last 30 days; earlier ones were all rewritten 11-11..11-24."
    }
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "listing_id": 4632063170,
+  "title": "Hospice IDG Meeting Tracker, IDG Meeting Template, Hospice IDT Prep Sheet, Hospice Nurse Case Manager Spreadsheet, Excel Google Sheets",
+  "price": 14.99,
+  "niche": "Medicare hospice IDG/IDT paperwork for hospice teams (sibling of hospice recert 11-30, which had 6 views in 4 days)",
+  "keyword": "hospice idg meeting",
+  "total_results": 30,
+  "best_competitor_views": 2793,
+  "taxonomy_id": 12476,
+  "competitors_note": "hospice idg meeting (30): 1631000010 IDG recert tool 2793v/43fav $2.99 (40559438, 1 PDF); 4340900745 IDG charting toolkit 2017v/44fav CAD9.99 (58219623, 10-page non-fillable PDF); 4557817700 IDT prep sheet 1547v/16fav $4.99 (50149700); 46501555 IDG sheets 96-428v at $30-35; median price of comps with 50+ views ~$29.99 -> capped $14.99. All competitors are PDFs; ours adds xlsx with auto agenda, benefit period/recert/F2F/15-day review dates, SAMPLE, Letter+A4, DOCX.",
+  "other_keywords_checked": {
+   "medigap plan comparison": "37, ours already (4614670613)",
+   "hospice admission checklist": "51, many 1k-11k views but $3-7 and PDF-saturated",
+   "annual wellness visit template": "6, max 41 views - fails",
+   "hospice caseload tracker": "11, 72v+114v (2 shops) - qualifies but overlaps our recert tracker",
+   "hsa receipt tracker": "108, ours already",
+   "hospice aide supervisory visit": "3, max 19 views - fails",
+   "hospice death visit checklist": "8, 268/119/72/64v - qualifies, sibling candidate",
+   "idt meeting template": "18, 2903/1547/602v",
+   "hospice social worker template": "11, mixed (shirts/PNGs)"
+  },
+  "files": "Hospice_IDG_Meeting_Toolkit.zip (BLANK+SAMPLE xlsx, 12-page PDF Letter+A4, DOCX, Start Here)",
+  "images": 8,
+  "gumroad_url": "https://korichii.gumroad.com/l/gkkfzy",
+  "yesterday_views": {
+   "4631264086": {
+    "views": 0,
+    "favorites": 0
+   }
+  },
+  "recent_feedback": {
+   "4630456614": 0,
+   "4629620184": 0,
+   "4628826004": 6,
+   "4628103824": 0,
+   "4627409455": 1,
+   "4614670613": 121,
+   "4615464135": 23,
+   "4620031296": 11,
+   "4606213566": 24,
+   "4607917182": 32
+  },
+  "zero_after_7_days": [
+   "4618395895 medicare enrollment workbook",
+   "4619199037 medicare in spanish",
+   "4620833226 medicare appeal",
+   "4621601378 hospital bill negotiation",
+   "4623696408 medicare part d cost calculator",
+   "4626022725 medicare agent marketing kit"
+  ],
+  "sales_check": "no new sales in last 24h (Etsy receipts: only 2026-11 order; Gumroad sales: none)"
+ },
+ {
+  "date": "2026-12-04",
+  "platform": "gumroad",
+  "id": "33uLbKJgLCRh-TiladX75Q==",
+  "short_url": "https://korichii.gumroad.com/l/gkkfzy",
+  "price": 16.99,
+  "title_hint": "Hospice IDG Meeting Tracker & Toolkit"
+ },
+ {
+  "date": "2026-12-04",
+  "rewrites": [
+   {
+    "listing_id": 4604053122,
+    "keyword": "holiday visit checklist aging parent",
+    "total_results": 38,
+    "related_keyword": "elderly parent checklist (936); viewed phrases: signs elderly parent needs help (174-359v), christmas visit checklist (43v), nursing home visits (33-35v)",
+    "old_title": "Holiday Visit Checklist for Aging Parent, Printable Caregiver Check-In Kit, Senior Home Safety & Family Action Plan PDF",
+    "new_title": "Holiday Visit Checklist for Aging Parents, Signs Elderly Parent Needs Help, Christmas Visit Checklist, Senior Home Safety Caregiver PDF",
+    "views_before": 3,
+    "favorites_before": 0,
+    "tags_changed": true,
+    "note": "Oldest same-niche listing with <5 views not rewritten. Holiday-visit keyword is crowded with 0-view listings (no competitor 50+ views); rewrite targets the seasonal Christmas phrase."
+   }
+  ]
  }
 ]
