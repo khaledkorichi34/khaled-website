@@ -2750,5 +2750,76 @@
     "note": "Oldest same-niche listing with <5 views not rewritten. Holiday-visit keyword is crowded with 0-view listings (no competitor 50+ views); rewrite targets the seasonal Christmas phrase."
    }
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "listing_id": 4632836496,
+  "title": "Hospice Pronouncement Checklist, Hospice Death Visit Checklist, Death Documentation, Hospice Nurse Cheat Sheet, Post Mortem Care",
+  "price": 7.99,
+  "niche": "Medicare hospice clinician paperwork - death visit / pronouncement (sibling of hospice recert 11-30 and IDG 12-04)",
+  "keyword": "hospice pronouncement checklist",
+  "total_results": 5,
+  "best_competitor_views": 1328,
+  "taxonomy_id": 12476,
+  "competitors_note": "hospice pronouncement checklist (5): 1625905146 1-page PDF 1328v/29fav $2.00 (41751802); 4446744483 1-page PDF+Canva 268v/15fav 27 DKK (~$4, 46501555); 4472153201 checklist+narrative 104v/9fav 35 DKK (~$5.5, 46501555); 4586432178 & 4591203944 2-page fillable 8v/4v $5.99 (68241541). Median of comps with views ~$4 -> floor $7.99. Ours adds 12 fillable pages (record, notification log, med disposal with witness, post-mortem/DME, 7-box narrative builder, family handout, IDG/bereavement hand-off, audit, pocket cards), SAMPLE, Excel death visit log with dashboard, DOCX, Letter+A4.",
+  "other_keywords_checked": {
+   "medigap comparison chart": "4, only 1 comp with 50+ views - fails",
+   "turning 65 medicare checklist": "69, ours exists (4613090783, 4618395895)",
+   "medicare supplement comparison": "6, max 43v - fails",
+   "hospice death visit checklist": "8, 268/121/72/64v - qualifies (same comps)",
+   "medigap plan g vs n": "1, 0v - fails",
+   "medicare advantage comparison worksheet": "39, ours exists (4606213566)",
+   "post mortem care checklist": "1, 8v - fails",
+   "hospice nurse visit note": "103, many 1k-10k views - crowded, sibling candidate",
+   "hospice nurse documentation cheat sheet": "66, 46501555 dominates, $3-50 DKK",
+   "medicare part b late penalty": "6, max 9v - fails"
+  },
+  "files": "Hospice_Pronouncement_Death_Visit_Toolkit.zip (Start Here, fillable 12-page PDF Letter+A4, SAMPLE PDF, xlsx BLANK+SAMPLE, DOCX)",
+  "images": 9,
+  "gumroad_url": "https://korichii.gumroad.com/l/uzpnnd",
+  "yesterday_views": {
+   "4632063170": {
+    "views": 0,
+    "favorites": 0
+   }
+  },
+  "recent_feedback": {
+   "4631264086": 0,
+   "4630456614": 0,
+   "4629620184": 0,
+   "4628826004": 6,
+   "4628103824": 0,
+   "4614670613": 128,
+   "4615464135": 23,
+   "4620031296": 11,
+   "4627409455": 1
+  },
+  "verified_facts": "42 CFR 418.64(d): bereavement services up to 1 year after death (eCFR). DEA/SUPPORT Act hospice disposal referenced only as 'per agency policy, state law and federal rules'.",
+  "sales_check": "no new sales in last 24h (Etsy receipts: only the 2026-11 order; Gumroad /v2/sales after 2026-12-04: none)"
+ },
+ {
+  "date": "2026-12-05",
+  "platform": "gumroad",
+  "id": "2o5WCqCxDhqJWLJ4Hq2CCg==",
+  "short_url": "https://korichii.gumroad.com/l/uzpnnd",
+  "price": 9.99,
+  "title_hint": "Hospice Pronouncement Checklist & Death Visit Toolkit"
+ },
+ {
+  "date": "2026-12-05",
+  "rewrites": [
+   {
+    "listing_id": 4617019046,
+    "keyword": "medicare lead tracker",
+    "total_results": 14,
+    "related_keyword": "insurance agent lead tracker (88): viewed comps use 'insurance agent crm spreadsheet', 'lead tracker', 'sales pipeline dashboard' (376v, 127v, 765v, 2663v)",
+    "old_title": "Medicare Lead Tracker Spreadsheet, Insurance Agent Lead Tracker & Follow Up CRM, Turning 65 IEP Calculator, AEP Sales Tracker, Excel",
+    "new_title": "Medicare Lead Tracker, Insurance Agent CRM Spreadsheet, Insurance Lead Tracker, Turning 65 Lead Tracker, Sales Pipeline Dashboard, Excel",
+    "views_before": 2,
+    "favorites_before": 0,
+    "tags_changed": true,
+    "note": "Oldest Medicare-niche listing with <5 views not rewritten in last 30 days."
+   }
+  ]
  }
 ]
