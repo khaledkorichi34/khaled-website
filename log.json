@@ -2821,5 +2821,79 @@
     "note": "Oldest Medicare-niche listing with <5 views not rewritten in last 30 days."
    }
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "listing_id": 4633544166,
+  "title": "Hospice Triage Call Log, Hospice On Call Nurse Toolkit, After Hours Call Log, Telephone Triage Worksheet, SBAR Handoff, Excel PDF",
+  "price": 8.99,
+  "niche": "Medicare hospice clinician paperwork - after-hours on-call triage (sibling of hospice recert 11-30, IDG 12-04, pronouncement 12-05)",
+  "keyword": "hospice triage",
+  "total_results": 18,
+  "best_competitor_views": 1491,
+  "taxonomy_id": 12476,
+  "competitors_note": "hospice triage (18): 4323903696 telephone triage worksheet 1491v/24fav CAD7.99 (58219623, non-editable PDF); 1850388696 triage guide 273v $9.99 (41251154); 4521746506 on-call triage toolkit 88v $15.99 (63710588, 28 PDF pages); 4512607312 triage & handoff set 72v 30 DKK (46501555, 2-page Canva); related 'hospice on call nurse' (47): 4570690335 on-call quick reference 395v $8.99 (63019261). Median of comps with 50+ views = $8.99. All comps PDF/Canva only; ours adds xlsx (auto response minutes past midnight, target flag, auto handoff list, dashboard, pharmacy/DME tracker), 14-page fillable PDF Letter+A4 with filled example, DOCX, family fridge sign.",
+  "research_keywords": {
+   "medigap plan g vs n": 1,
+   "medicare supplement comparison": 6,
+   "medicare supplement agent": 5,
+   "medicare advantage comparison spreadsheet": "19 (ours already 2 of them)",
+   "annual wellness visit template": "6 (max 41v)",
+   "home health admission checklist": 31,
+   "hospice social worker": "284 (mostly shirts)",
+   "hospice admission checklist": "50 (many 1k-11k views but $3-7)",
+   "hospice psychosocial assessment": 0,
+   "hospice medication reconciliation": "5 (232v, 97v)",
+   "home health aide care plan": 48,
+   "hospice caseload tracker": "11 (115v, 73v) - sibling candidate",
+   "aide supervisory visit": "6 (max 19v - no)",
+   "home health visit note template": "166 (crowded)",
+   "hospice nurse orientation": 32,
+   "hospice on call nurse": 47,
+   "hospice triage": 18,
+   "on call nurse log": 64
+  },
+  "gumroad_url": "https://korichii.gumroad.com/l/uylzg",
+  "feedback_yesterday": {
+   "listing_id": 4632836496,
+   "views": 0,
+   "favorites": 0
+  },
+  "feedback_newest": {
+   "4632063170": 0,
+   "4631264086": 0,
+   "4630456614": 0,
+   "4629620184": 0,
+   "4628826004": 6,
+   "4628103824": 0,
+   "4627409455": 1,
+   "4614670613_medigap_vs_ma": 129
+  },
+  "sales_check": "no new Etsy receipts or Gumroad sales in last 24h"
+ },
+ {
+  "date": "2026-12-06",
+  "platform": "gumroad",
+  "id": "qSzT3v87QscF3muYZxP9JQ==",
+  "short_url": "https://korichii.gumroad.com/l/uylzg",
+  "price": 10.99,
+  "title_hint": "Hospice Triage Call Log & On-Call Nurse Toolkit"
+ },
+ {
+  "date": "2026-12-06",
+  "rewrites": [
+   {
+    "listing_id": 4604768198,
+    "keyword": "caregiver interview questions",
+    "total_results": 52,
+    "related_keyword": "hiring a caregiver (209); viewed comps: caregiver hiring checklist/interview questions 64v, caregiver interview guide hiring in home care for aging parents 190v, questions to ask a home care agency 85v",
+    "old_title": "Hiring an In-Home Caregiver Kit Printable, Caregiver Interview Questions, Scorecard and Reference Check for Aging Parent, Letter & A4",
+    "new_title": "Caregiver Interview Questions, Hiring a Caregiver for Aging Parent, Caregiver Hiring Checklist, Questions to Ask Home Care Agency, PDF",
+    "views_before": 1,
+    "favorites_before": 0,
+    "tags_changed": true,
+    "note": "Oldest same-niche (aging parent / senior care paperwork) listing with <5 views not rewritten in last 30 days."
+   }
+  ]
  }
 ]
