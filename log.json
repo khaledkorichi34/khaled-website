@@ -2895,5 +2895,76 @@
     "note": "Oldest same-niche (aging parent / senior care paperwork) listing with <5 views not rewritten in last 30 days."
    }
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "listing_id": 4634286984,
+  "title": "Hospice Medication Reconciliation, Controlled Substance Count Log, Narcotic Count Sheet, Medication Reconciliation Form, Hospice Nurse Excel",
+  "price": 8.99,
+  "niche": "Medicare hospice clinician paperwork - medication reconciliation / controlled drugs (sibling of hospice recert, IDG, pronouncement, triage)",
+  "keyword": "hospice medication reconciliation",
+  "total_results": 5,
+  "best_competitor_views": 233,
+  "taxonomy_id": 12476,
+  "competitors_note": "hospice medication reconciliation (5): 4529852650 med safety bundle (med rec, MAR, controlled count) 233v/10fav $9.99 (63279850, PDF); 4563424659 4 med admin templates 97v/6fav $4.99 (36511611); 4515777649 home health med workbook 19v $13.99 (63710588); 4588880242 2-page med rec sheet 5v/2fav $5.99 and 4594303946 med safety toolkit 4v $8.75 (68241541). Median of comps with views $8.75 -> $8.99. Related: 'controlled substance count log' 22 results (4013/2080/1921/1027v), 'medication reconciliation form' 26 (883/635/435v). All comps PDF only; ours adds xlsx (auto discrepancy flags across 4 sources, running count balance with difference + witness check, comfort kit expiry, disposal witness check, 418.106 policy documentation check, dashboard), 13-page fillable PDF Letter+A4 with filled SAMPLE, DOCX.",
+  "research_keywords": {
+   "irmaa calculator": "49, ours exists (4613884452)",
+   "medicare binder printable": "113, max 79v - flooded, low views",
+   "medicare part d drug cost": "28, ours exists (4623696408)",
+   "medical bill tracker spreadsheet": "511 - fails",
+   "medicare advantage open enrollment": "63, ours ranks #2 (4614670613 132v)",
+   "medicare supplement quote comparison": "0",
+   "hospice caseload tracker": "10 (115v/73v) - qualifies but overlaps our recert/IDG trackers",
+   "medicare savings program": "6, max 39v - fails",
+   "hospice medication reconciliation": "5 - QUALIFIES (233v, 97v, different shops)",
+   "medicaid application checklist": "22, max 26v - fails",
+   "medication reconciliation form": "26 (883/635/435v)",
+   "controlled substance count log": "22 (4013/2080/1921v)"
+  },
+  "verified_facts": "42 CFR 418.54(c)(6) drug profile (findlaw copy) and 418.106(e)(2)(i) controlled drug policy provide/discuss/document (Cornell LII), read 2026-12-07.",
+  "files": [
+   "Hospice_Medication_Reconciliation_Toolkit.zip (00_Start_Here.pdf, tracker BLANK+SAMPLE xlsx, fillable PDF Letter+A4 13p, editable DOCX)"
+  ],
+  "images": 9,
+  "gumroad_url": "https://korichii.gumroad.com/l/mwzfua",
+  "yesterday_views": {
+   "4633544166 hospice triage": 0
+  },
+  "recent_feedback": {
+   "4633544166 triage (12-06)": "0v",
+   "4632836496 pronouncement (12-05)": "0v",
+   "4632063170 IDG (12-04)": "4v",
+   "4631264086 HH recert (12-03)": "0v",
+   "4630456614 homebound (12-02)": "0v",
+   "4629620184 agent expense (12-01)": "0v",
+   "4628826004 hospice recert (11-30)": "6v",
+   "4614670613 Medigap vs MA calc": "132v (was 117)"
+  },
+  "sales_check": "No new Etsy receipt or Gumroad sale in last 24h (latest Etsy receipt is the Medicare plan comparison sale from Nov)."
+ },
+ {
+  "date": "2026-12-07",
+  "platform": "gumroad",
+  "id": "ZnxKjF0iqu2sZGw9Wh13Hg==",
+  "short_url": "https://korichii.gumroad.com/l/mwzfua",
+  "price": 10.99,
+  "title_hint": "Hospice Medication Reconciliation & Controlled Substance Count Toolkit"
+ },
+ {
+  "date": "2026-12-07",
+  "rewrites": [
+   {
+    "listing_id": 4604768244,
+    "keyword": "long distance caregiver",
+    "total_results": 184,
+    "related_keyword": "viewed comps: 'Long Distance Caregiver Planner | Caregiver Log and Visit Checklist for Aging Parents' 57v, Google Sheets elder care organizer 52v, 'Long-Distance Caregiver Organizer for Aging Parent Care' 38v; phrases aging parent care binder, caring for aging parents from afar, visit checklist, check-in log",
+    "old_title": "Long Distance Caregiver Planner Printable, Aging Parent Check-In Call Log, Local Care Team and Visit Planner, Letter & A4 PDF",
+    "new_title": "Long Distance Caregiver Planner, Aging Parent Care Binder, Caring for Aging Parents From Afar, Visit Checklist, Check In Call Log, PDF",
+    "views_before": 0,
+    "favorites_before": 0,
+    "tags_changed": true,
+    "note": "Oldest same-niche (aging parent paperwork) listing with <5 views not rewritten in last 30 days (4603329975 skipped: 6 views)."
+   }
+  ]
  }
 ]
