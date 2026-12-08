@@ -2966,5 +2966,78 @@
     "note": "Oldest same-niche (aging parent paperwork) listing with <5 views not rewritten in last 30 days (4603329975 skipped: 6 views)."
    }
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "listing_id": 4635110095,
+  "title": "Household Employee Payroll, Nanny Tax Spreadsheet, Caregiver Payroll for Aging Parent, Schedule H and W-2 Worksheet, Excel Google Sheets",
+  "price": 9.99,
+  "niche": "Tax season money paperwork for the 60+/caregiver buyer - household employer payroll (caregiver for a parent, nanny, housekeeper): W-2 + Schedule H",
+  "keyword": "household employee payroll",
+  "total_results": 22,
+  "best_competitor_views": 235,
+  "taxonomy_id": 12478,
+  "competitors_note": "household employee payroll (22): 4376708729 Domestic Payroll Ledger 235v $9.99 (62268323); 4586487610 Nanny Payroll Calculator 2026 166v $19.99 (68102707, xlsx+6p PDF); 4615231957 Clearfolio nanny/caregiver payroll 20v EUR12.99; 4573155608 14-tab nanny tax AUD42 15v. 'nanny tax spreadsheet' 54 results incl. 1461340729 695v $9.99 (42491826). Median of comps with 50+ views = $9.99. Taxonomy 12478 like the top comps. Ours adds: elder-care angle (who is the employer, parent/child 21+ exceptions, agency vs employee), 2026+2027 figures, threshold catch-up, family-pays-share mode with W-2 box 1, Care Cost Summary, 13-page fillable guide Letter+A4 with SAMPLE W-2 worksheet, SAMPLE workbook.",
+  "research_keywords": {
+   "rmd calculator spreadsheet": "61, ours exists (4625267986) - fails",
+   "hsa receipt tracker": "113, ours exists (4611072791)",
+   "medical expense tax deduction tracker": "105, comps 3761/3085/1079v - crowded, ours has medical mileage",
+   "1099 nurse expense tracker": "5, max 20v - fails",
+   "household employee payroll": "22 - QUALIFIES (235v, 166v, different shops)",
+   "qualified charitable distribution tracker": "1, 5v - fails",
+   "retiree tax organizer": "6, max 3v - fails",
+   "estimated tax payment tracker": "326, max 31v - fails",
+   "nanny tax spreadsheet": "54 (695v, 166v)",
+   "caregiver payroll spreadsheet": "43, max 39v",
+   "nanny payroll spreadsheet": "43 (695v, 166v)",
+   "medical mileage log": "123, ours exists"
+  },
+  "verified_facts": "IRS Pub 926 (2026) read 2026-12-08: $3,000 threshold, 6.2%/1.45% each, SS base $184,500, FUTA $1,000/quarter, $7,000, 6.0% - 5.4%, family exceptions (spouse, child<21, parent w/ exception, under 18), W-2/W-3 due Feb 1 2027, Schedule H Apr 15 2027, records 4 years, agency workers not your employee. IRS draft Pub 926 for 2027: $3,100 threshold, base $192,300, W-2 Jan 31 2028, Sch H Apr 18 2028. SSA cbb page: 2027 base $192,300.",
+  "files": [
+   "Household_Employee_Payroll_Toolkit.zip (00_Start_Here.pdf, BLANK + SAMPLE xlsx 10 tabs, 13-page fillable guide Letter + A4)"
+  ],
+  "images": 9,
+  "gumroad_url": "https://korichii.gumroad.com/l/kttido",
+  "yesterday_views": {
+   "4634286984 hospice med rec": 0
+  },
+  "recent_feedback": {
+   "4634286984 med rec (12-07)": "0v",
+   "4633544166 triage (12-06)": "0v",
+   "4632836496 pronouncement (12-05)": "0v",
+   "4632063170 IDG (12-04)": "4v",
+   "4631264086 HH recert (12-03)": "0v",
+   "4630456614 homebound (12-02)": "0v",
+   "4629620184 agent expense (12-01)": "0v",
+   "4628826004 hospice recert (11-30)": "6v",
+   "4614670613 Medigap vs MA calc": "132v"
+  },
+  "sales_check": "No new Etsy receipt or Gumroad sale in last 24h.",
+  "issues": "Gumroad rejects the acronym 'FUTA' as an adult keyword ('Adult keywords are not allowed') - write 'federal unemployment tax' on Gumroad. Also avoided 'adult child/son' wording there."
+ },
+ {
+  "date": "2026-12-08",
+  "platform": "gumroad",
+  "id": "RPYmV8d-RBVFsxOu_dvkzQ==",
+  "short_url": "https://korichii.gumroad.com/l/kttido",
+  "price": 11.99,
+  "title_hint": "Household Employee Payroll & Tax Tracker - Caregiver, Nanny, Housekeeper (W-2 + Schedule H numbers)"
+ },
+ {
+  "date": "2026-12-08",
+  "rewrites": [
+   {
+    "listing_id": 4607422853,
+    "keyword": "aging parent finances",
+    "total_results": 54,
+    "related_keyword": "elderly parent bill tracker (54). Viewed comps: POA ledgers 104/46/40v, Aging Parent Financial Organizer 41v, Aging Parents Financial Planner managing parents' finances 38v, Elder Care Budget Planner 29v, Aging Parent Bill & Financial Organizer 27v, Aging Parent Bill Tracker | Caregiver Financial Organizer 24v",
+    "old_title": "Parent's Finances Organizer Spreadsheet for Excel & Google Sheets, Aging Parent Bill Pay Tracker, Caregiver Money Manager + Printables",
+    "new_title": "Aging Parent Finances Spreadsheet, Elderly Parent Bill Tracker, Caregiver Financial Organizer, Managing Parents Finances, Excel Sheets",
+    "views_before": 0,
+    "favorites_before": 0,
+    "tags_changed": true,
+    "note": "Oldest money-paperwork listing for the same aging-parent/caregiver buyer with <5 views not rewritten in last 30 days (older generic budget/party/wedding planners are a different buyer)."
+   }
+  ]
  }
 ]
