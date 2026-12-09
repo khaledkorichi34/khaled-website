@@ -3039,5 +3039,76 @@
     "note": "Oldest money-paperwork listing for the same aging-parent/caregiver buyer with <5 views not rewritten in last 30 days (older generic budget/party/wedding planners are a different buyer)."
    }
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "listing_id": 4635980329,
+  "title": "Representative Payee Ledger, Rep Payee Record Book for Aging Parent, Social Security Payee Log, SSI Annual Report Worksheet, Excel",
+  "price": 11.99,
+  "niche": "Tax-season / new-year money paperwork for the aging-parent buyer - representative payee records for a parent's Social Security / SSI (sibling of the Senior Benefits tracker that sold 2026-12-08)",
+  "keyword": "representative payee",
+  "total_results": 16,
+  "best_competitor_views": 81,
+  "taxonomy_id": 12476,
+  "competitors_note": "representative payee (16): 4548909937 Excel-only 11 tabs 81v/1fav EUR16.90 (63076147); 4605903037 13-tab xlsx 57v/1fav $9.99 (37237453); 4608015365 20-tab 29v $9.99 (38611542); others 0-10v. Price = median of comps with views ($11.99). Gaps we added: 2 parents in one file, BLANK+SAMPLE, 13-page fillable PDF Letter+A4, bank reconciliation on year-end, SSI first-of-month resource check, $30 facility personal needs check, changes-to-report log, payee expense repay log, family update.",
+  "other_keywords_checked": {
+   "power of attorney ledger": "35 results, 2142v/416v/71v/59v - qualifies but ~25 same-concept listings created in last 2 months",
+   "dependent care fsa tracker": "38, 285v/119v (parents of young kids, different buyer)",
+   "medicare savings program": "6, max 41v - no",
+   "charitable donation tracker": "180, 3630v but $1-6 prices",
+   "executor spreadsheet": "784, crowded",
+   "tax document checklist": "912, no viewed comps",
+   "guardianship accounting": "34, max 73v",
+   "estate inventory spreadsheet": "500, 403/284/173v",
+   "caregiver tax deduction": "12, max 39v",
+   "power of attorney record book": "23, max 44v"
+  },
+  "facts_verified": "SSA EN-05-10076 (duties, changes to report, $30 facility personal needs, account title examples, exempt payees); ssa.gov SSI resources 2026 edition ($2,000/$3,000); POMS GN 00605.001/.015 (annual accounting, exemptions); ssa.gov payee FAQ (reimbursable out-of-pocket costs) - all read 2026-12-09",
+  "files": "Representative_Payee_Record_Book.zip (BLANK+SAMPLE xlsx, 13-page fillable PDF Letter + A4, Start Here PDF); 9 images",
+  "gumroad_url": "https://korichii.gumroad.com/l/drmtc",
+  "yesterday_feedback": {
+   "4635110095 household payroll (12-08)": "1 view, 0 fav",
+   "4634286984 hospice med rec (12-07)": "0 views",
+   "4633544166 hospice triage (12-06)": "0 views",
+   "4632836496 hospice pronouncement (12-05)": "0 views",
+   "4628826004 hospice recert (11-30)": "6 views",
+   "4614670613 Medigap vs MA calculator": "137 views",
+   "4613090799 senior benefits tracker": "1 view, SOLD 2026-12-08 ($6.99, receipt 4273488266)"
+  },
+  "sales_last_24h": [
+   {
+    "platform": "etsy",
+    "receipt_id": 4273488266,
+    "listing_id": 4613090799,
+    "price": 6.99,
+    "buyer_first_name": "Lorie"
+   }
+  ],
+  "gumroad_sales_last_24h": 0
+ },
+ {
+  "date": "2026-12-09",
+  "platform": "gumroad",
+  "id": "r6IDk_4x7fFhlDeo2zJ-ig==",
+  "short_url": "https://korichii.gumroad.com/l/drmtc",
+  "price": 13.99,
+  "title_hint": "Representative Payee Record Book - Social Security & SSI Payee Ledger for a Parent"
+ },
+ {
+  "date": "2026-12-09",
+  "rewrites": [
+   {
+    "listing_id": 4608073206,
+    "keyword": "assisted living cost comparison",
+    "total_results": 49,
+    "related_keyword": "senior care cost calculator (36). Viewed comps: Senior Living Financial Planner Spreadsheet | Cost Comparison 405v, Assisted Living Comparison & Cost Calculator 101v, Senior Care Cost Comparison Calculator Home/Assisted Living/Nursing Home 51v, Long Term Care Cost Calculator 14v",
+    "old_title": "Senior Care Cost Calculator Spreadsheet, Assisted Living vs Home Care Cost Comparison for Aging Parent, Excel & Google Sheets",
+    "new_title": "Assisted Living Cost Comparison Spreadsheet, Senior Care Cost Calculator, Home Care vs Assisted Living, Long Term Care Cost, Excel Sheets",
+    "views_before": 2,
+    "favorites_before": 0,
+    "tags_changed": true,
+    "note": "Oldest aging-parent money listing with <5 views not rewritten in last 30 days (4600359551 and 4606871090 have 5 views)."
+   }
+  ]
  }
 ]
