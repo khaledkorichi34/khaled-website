@@ -3110,5 +3110,76 @@
     "note": "Oldest aging-parent money listing with <5 views not rewritten in last 30 days (4600359551 and 4606871090 have 5 views)."
    }
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "listing_id": 4636845097,
+  "title": "Successor Trustee Spreadsheet, Trust Accounting Spreadsheet, Trust Administration Tracker, Living Trust Organizer, Excel Google Sheets",
+  "price": 14.99,
+  "niche": "Tax-season / new-year money paperwork for the aging-parent buyer - adult child acting as successor trustee of a parent's living trust (trust accounting, Form 1041 / K-1 year-end packet)",
+  "keyword": "successor trustee spreadsheet",
+  "total_results": 25,
+  "best_competitor_views": 529,
+  "taxonomy_id": 12478,
+  "competitors_note": "successor trustee spreadsheet (25): shop 64423062 (CA attorney) 4512252292 bundle 529v/17fav $22.99, 4452037779 trust accounting 439v/7fav $24.99, 4507944390 expense tracker 257v/4fav $19.99, 4500517699 asset inventory 133v/6fav $19.99; 4589413740 (68420241) 70v $13.95; 4586423683 (62152069) 70v $19.90; 4585223490 StudioSow 46v/4fav $37; 4623587480 26v/2fav $19.99. Median of comps with views ~$19.99 -> capped at $14.99. Gaps we added: BLANK+SAMPLE, date-of-death value + gain/loss vs DOD, principal/income accounting with bank proof, Tax Year-End packet (1041/K-1 due date, 1099 inbox, distributions per beneficiary), distributions share check + ledger cross-check, 14-page fillable binder Letter+A4, 6 DOCX letters.",
+  "other_keywords_checked": {
+   "guardianship accounting": "35 results, comps 77v/40v(2fav)/41v, $13-42 - qualifies, next sibling candidate",
+   "conservatorship accounting": "16, same listings, max 77v",
+   "executor spreadsheet": "814, flooded",
+   "trust accounting spreadsheet": "81, 2153v generic ledger, many IOLTA/law-firm",
+   "dependent care fsa tracker": "40, comps 285v/119v/65v - qualifies (childcare angle; elder-care angle unserved)",
+   "estimated tax payment tracker": "337, no views",
+   "special needs trust accounting": "11, max 41v - fails",
+   "power of attorney ledger": "35, mostly new 0-15v (one 60v) - fails",
+   "elder care tax deduction": "5, max 21v - fails",
+   "irmaa calculator": "48 (rewrite research)",
+   "roth conversion spreadsheet": "66 (rewrite research)"
+  },
+  "facts_verified": "IRS i1041 (2025): trust files 1041 if gross income $600+; calendar-year 1041 + K-1s due April 15; Form 56 notice of fiduciary relationship; QRTs must get a new TIN after the decedent's death; Form 8855 sec. 645 election due with first 1041. IRS FAQ gifts & inheritances: basis = FMV at date of death (or alternate valuation if elected).",
+  "gumroad_url": "https://korichii.gumroad.com/l/zhofwl",
+  "gumroad_price": 16.99,
+  "images": 10,
+  "files": "1 ZIP (BLANK+SAMPLE xlsx, binder PDF Letter+A4, letters DOCX, START HERE PDF)",
+  "media_commit": "be4b266806f53433ba0d1d13089c1975bbc45700",
+  "sales_check": "no new Etsy or Gumroad sale in the last 24h (last Etsy sale 2026-12-08, receipt 4273488266, already >24h)",
+  "yesterday_views": {
+   "4635980329": {
+    "views": 0,
+    "favorites": 0
+   }
+  },
+  "newest5_views": {
+   "4635980329": 0,
+   "4635110095": 1,
+   "4634286984": 0,
+   "4633544166": 1,
+   "4632836496": 0
+  },
+  "feedback_note": "Medigap vs MA calculator 4614670613 now 140 views (only real traction), 2027 Medicare plan comparison 25v, agent toolkit 33v; hospice line 0-4 views after 3-8 days; 4632836496 (12-05) still 0 after 5 days."
+ },
+ {
+  "date": "2026-12-10",
+  "platform": "gumroad",
+  "id": "JHC9Ea56lTvWM-MNIutxpQ==",
+  "short_url": "https://korichii.gumroad.com/l/zhofwl",
+  "price": 16.99,
+  "title_hint": "Successor Trustee Spreadsheet & Trust Accounting Toolkit"
+ },
+ {
+  "date": "2026-12-10",
+  "rewrites": [
+   {
+    "listing_id": 4613884452,
+    "keyword": "irmaa calculator",
+    "total_results": 48,
+    "related_keyword": "roth conversion spreadsheet (66). Viewed comps: Medicare Enrollment Guide | IRMAA Calculator 678v/11fav, Roth Conversion Calculator Spreadsheet ... Retirement Tax Planner 565v/17fav, Roth Conversion Calculator & IRMAA Planner | Retirement Tax Spreadsheet | Medicare Premium Planner 293v, Social Security Optimizer ... IRMAA 223v, Medicare IRMAA Bracket Planner",
+    "old_title": "Medicare IRMAA Calculator Spreadsheet, Roth Conversion Tax Bracket Planner, Part B Premium Surcharge, SSA-44 Appeal, Excel Google Sheets",
+    "new_title": "IRMAA Calculator Spreadsheet, Roth Conversion Calculator, Medicare Premium Planner, Retirement Tax Spreadsheet, IRMAA Bracket Planner, Excel",
+    "views_before": 0,
+    "favorites_before": 0,
+    "tags_changed": true,
+    "note": "Oldest same-niche (60+ tax/money paperwork) listing with <5 views not rewritten in the last 30 days; tax-season relevant (IRMAA is set by the tax return)."
+   }
+  ]
  }
 ]
