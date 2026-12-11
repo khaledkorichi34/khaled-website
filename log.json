@@ -3181,5 +3181,77 @@
     "note": "Oldest same-niche (60+ tax/money paperwork) listing with <5 views not rewritten in the last 30 days; tax-season relevant (IRMAA is set by the tax return)."
    }
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "listing_id": 4637666586,
+  "title": "Form 1041 Checklist, Estate Tax Organizer, Executor Spreadsheet, Final 1040 for Deceased Parent, Trust Tax Return and K-1 Tracker, Excel",
+  "price": 14.99,
+  "niche": "Tax-season money paperwork for the aging-parent buyer - executor/trustee tax returns after a parent's death (final 1040, Form 1041 + K-1s, Form 706 test); sibling of successor trustee 4636845097",
+  "keyword": "form 1041 checklist",
+  "total_results": 6,
+  "best_competitor_views": 102,
+  "taxonomy_id": 1874,
+  "competitors_note": "form 1041 checklist (6): shop 51474859 1833971265 102v/5fav $14.99 and 1820223912 68v/2fav $14.99 (one-file preparer checklists), 1820404880 34v; shop 68746275 4605637797 Executor Spreadsheet + Estate Tax Organizer 54v $24.99; shop 63302275 4599940543 CPA kit 4v $39. Median of comps with views $14.99. Added what they lack: date-of-death deadline calculator (calendar/fiscal), 1099 before/after-death split with nominee flags, 65-day window flags, K-1 tracker, Filing Test, expense routing, filled SAMPLE, 14-page fillable binder Letter+A4, 4 DOCX letters.",
+  "other_keywords_checked": {
+   "guardianship accounting": "35 results; 79v/41v/41v, 2 shops with 2 fav - qualifies but ~12 same-concept listings",
+   "dependent care fsa tracker": "40; 285v/119v old, new ones 0-20v",
+   "medicare eob tracker": "15; max 29v - no",
+   "executor final tax return": "3; 68v",
+   "charitable donation tracker": "182 crowded",
+   "conservatorship accounting": "16; same as guardianship",
+   "inherited ira rmd": "9; only 49v",
+   "retiree tax organizer": "7; all 0-3v - no demand",
+   "medical expense deduction": "125 crowded",
+   "nursing home tax deduction": "1",
+   "estate tax organizer": "326 (UK/realtor noise)",
+   "deceased final tax return": "0",
+   "power of attorney ledger": "38; ~25 new same-concept",
+   "tax preparer checklist": "345 crowded"
+  },
+  "facts_verified": "irs.gov Dec 2026: i1041 ($600 gross income or NRA beneficiary; due 15th day of 4th month; 7004 = 5.5 months; 8855 by first 1041 due date), Pub 559 (first year <=12 months ending month-end; 65-day election; estimated tax for years ending 2+ years after death; K-1 by 1041 filing date; Form 56; medical paid within 1 year; funeral 706 only; admin expenses not both; excess deductions on termination; 1310 exceptions), i706 (9 months, 4768 6 months, 5-year late portability Rev Proc 2022-32), what's-new estate & gift (exclusion 2025 13.99M, 2026 15M, 2027 15.48M)",
+  "gumroad_url": "https://korichii.gumroad.com/l/qbzka",
+  "images": 9,
+  "files": "1 ZIP (BLANK+SAMPLE xlsx 15 tabs, binder Letter+A4 14p fillable, Start Here, 4 DOCX letters)",
+  "media_commit": "e1175621b169398bb18430052cfaefb4d1894e2d",
+  "sales_last_24h": 0,
+  "gumroad_sales_last_24h": 0,
+  "yesterday_feedback": {
+   "4636845097": {
+    "views": 0,
+    "fav": 0
+   }
+  },
+  "newest5_views": {
+   "4636845097": 0,
+   "4635980329": 0,
+   "4635110095": 1,
+   "4634286984": 0,
+   "4633544166": 1
+  },
+  "feedback_note": "Medigap vs MA calculator 4614670613 now 144 views (only traction); hospice recert 4628826004 6v; 12-06..12-10 launches 0-1 views. Senior Benefits 4613090799 sold 12-08 (counted views lag)."
+ },
+ {
+  "date": "2026-12-11",
+  "platform": "gumroad",
+  "id": "sBzmdwJKNis6MuONzePWEg==",
+  "short_url": "https://korichii.gumroad.com/l/qbzka",
+  "price": 16.99,
+  "title_hint": "Form 1041 Checklist & Estate Tax Organizer - Final 1040, K-1s, Executor Spreadsheet"
+ },
+ {
+  "date": "2026-12-11",
+  "rewrites": [
+   {
+    "listing_id": 4608803835,
+    "keyword": "budget by paycheck spreadsheet",
+    "total_results": 20404,
+    "related_keyword": "viewed comps: Budget by Paycheck Spreadsheet... 148852v/4411fav, Paycheck Budget Planner Google Sheets 2076v, Bills by Payday Tracker 105v, biweekly budget planner / bill calendar phrases",
+    "old_title": "2027 Paycheck Budget Planner Spreadsheet for Excel & Google Sheets, Biweekly Budget by Paycheck, Bill Due Date Tracker + Printables",
+    "new_title": "Budget by Paycheck Spreadsheet 2027, Biweekly Budget Planner, Paycheck Budget Template, Bills by Payday Tracker, Excel Google Sheets",
+    "new_tags": "budget by paycheck,paycheck budget,biweekly budget,paycheck planner,bills by payday,bill calendar,bill due dates,budget template,2027 budget planner,biweekly paycheck,paycheck to paycheck,budget spreadsheet,bill tracker 2027",
+    "views_before": 1
+   }
+  ]
  }
 ]
