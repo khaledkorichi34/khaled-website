@@ -3253,5 +3253,78 @@
     "views_before": 1
    }
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "listing_id": 4638442689,
+  "title": "Guardianship Annual Report, Guardianship Accounting Spreadsheet, Conservatorship Annual Accounting, Guardian Binder, Court Report, Excel",
+  "price": 14.99,
+  "niche": "Tax-season / new-year money paperwork for the adult child of an aging parent - court guardian/conservator annual accounting + report on the person + ward's tax year-end (Form 56, 1099s)",
+  "keyword": "guardianship annual report",
+  "total_results": 8,
+  "best_competitor_views": 79,
+  "taxonomy_id": 12478,
+  "competitors_note": "guardianship annual report (8): shop 62152069 4593191967 79v $19.90 (7-tab accounting xlsx), shop 68724248 4623578931 45v/2fav $19.99 (14-tab xlsx + video), shop 64807626 4610350659 27v $20 (18p PDF), shop 57760261 4542818797 22v/2fav $14.99 (40p PDF), shop 66726520 15v $14. Median of comps with views ~$19.90 -> capped $14.99. Added what they lack: accounting + report on the person in ONE workbook, auto Report Prep counts (visits, moves, hospital stays, falls, decisions, last visit), bank rec as of any statement date, Tax Year-End tab (Form 56, 1099 inbox, calendar-year category totals), guardian time/mileage, filled SAMPLE, 16-page fillable binder Letter+A4.",
+  "other_keywords_checked": {
+   "dependent care fsa tracker": "43; 285v/4fav (39771193) + 119v/66v/59v (42923968) - qualifies, childcare-dominated; elder-care angle still unserved",
+   "estimated tax payment tracker": "346, flooded, max 31v",
+   "probate accounting spreadsheet": "226 crowded",
+   "estate inventory spreadsheet": "521 crowded",
+   "medicaid spend down tracker": "14; max 24v - no",
+   "life insurance claim checklist": "13; 107v/80v but mixed intent",
+   "widow checklist": "105 crowded",
+   "claiming parent as dependent": "3; 0-5v",
+   "elder care expense tracker": "201 crowded, max 62v",
+   "daycare tax statement": "208, old 1k-8k listings, off-niche",
+   "notary journal spreadsheet": "73, off-niche",
+   "guardianship binder": "79, mostly kinship/kids",
+   "conservatorship accounting": "16; same comps as guardianship",
+   "medicare summary notice tracker": "2; 3-4v - no demand"
+  },
+  "facts_verified": "irs.gov/instructions/i56 (Rev. June 2026): Form 56 line 1c guardian/custodian/conservator; separate Form 56 per person; filed with the IRS center where the person files; Part II to revoke/terminate; Form 2848 not 56 for authorized representatives. SSA POMS GN 00603.021: account title 'Beneficiary by Guardian, guardian' for court-appointed guardian payees. No year-specific numbers in the product.",
+  "gumroad_url": "https://korichii.gumroad.com/l/mtclfq",
+  "images": 9,
+  "files": "1 ZIP (BLANK+SAMPLE xlsx 16 tabs, binder Letter+A4 16p fillable, Start Here)",
+  "media_commit": "a0a282c3cf45863be170a7cdceaafd0b1bcf705d",
+  "sales_last_24h": 0,
+  "gumroad_sales_last_24h": 0,
+  "yesterday_feedback": {
+   "4637666586": {
+    "views": 0,
+    "fav": 0
+   }
+  },
+  "newest5_views": {
+   "4637666586": 0,
+   "4636845097": 0,
+   "4635980329": 0,
+   "4635110095": 1,
+   "4634286984": 0
+  },
+  "feedback_note": "Medigap vs MA calculator 4614670613 144v (only traction); hospice recert 4628826004 6v; Senior Benefits 4613090799 (sold 12-08) 1v. All 12-05..12-11 launches 0-1 views."
+ },
+ {
+  "date": "2026-12-12",
+  "platform": "gumroad",
+  "id": "SfEald7WKAoOlfrnW6TF7Q==",
+  "short_url": "https://korichii.gumroad.com/l/mtclfq",
+  "price": 16.99,
+  "title_hint": "Guardianship Annual Report Workbook - Accounting, Visits, Care & Tax Year-End"
+ },
+ {
+  "date": "2026-12-12",
+  "rewrites": [
+   {
+    "listing_id": 4613090813,
+    "keyword": "retirement savings tracker",
+    "total_results": 1457,
+    "related_keyword": "viewed comps: Retirement Planner Spreadsheet... 401k Tracker 2267v, Retirement Savings Tracker Spreadsheet, Roth IRA Tracker, IRA contribution log, Retirement Accounts 401(k) Tracker IRA Tracker 1025v",
+    "old_title": "2027 Retirement Savings Tracker Spreadsheet for Excel & Google Sheets, 401k and IRA Contribution Tracker, Employer Match Calculator",
+    "new_title": "Retirement Savings Tracker Spreadsheet 2027, 401k Tracker, IRA Contribution Tracker, Roth IRA Tracker, Employer Match, Excel Google Sheets",
+    "new_tags": "retirement tracker,401k tracker,ira tracker,roth ira tracker,retirement planner,savings tracker,401k contribution,ira contribution,employer match,retirement savings,investment tracker,retirement goal,2027 retirement",
+    "views_before": 3,
+    "note": "Oldest same-niche (money paperwork, IRA contributions count until the April tax deadline) listing with <5 views not rewritten in the last 30 days."
+   }
+  ]
  }
 ]
