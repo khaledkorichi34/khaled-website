@@ -3326,5 +3326,58 @@
     "note": "Oldest same-niche (money paperwork, IRA contributions count until the April tax deadline) listing with <5 views not rewritten in the last 30 days."
    }
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "listing_id": 4639163011,
+  "title": "Dependent Care FSA Tracker 2026 2027, Child Care FSA, Daycare Expense Log, Form 2441 Organizer, Aging Parent Care, Excel Google Sheets",
+  "price": 12.99,
+  "niche": "Tax-season / new-year money paperwork - Dependent Care FSA + child and dependent care credit for kids under 13 AND an aging parent (adult day care, 8-hour rule) - elder-care angle no competitor covers",
+  "keyword": "dependent care fsa tracker",
+  "total_results": 44,
+  "best_competitor_views": 285,
+  "taxonomy_id": 12476,
+  "competitors_note": "dependent care fsa tracker (44): 1722775056 Google-Sheets-only tracker 285v/4fav $10 (shop 39771193); shop 42923968 1689094543 child care budget+DCFSA 119v/2fav $24.99, 1681457473 66v/2fav $12.99, 1689521527 59v $29.99; planmaniac 4603431525 9-tab 2026 rules 20v EUR9.99. Also checked: 'child care fsa' 32 (same comps), 'medicaid spend down' 24 (max 39v - fails), 'medicare agent commission tracker' 27 (only 1 comp 385v - fails), 'medicare book of business' 22 (fails), 'medicare savings program' 6 (max 42v), 'medicare premium tracker' 10 (216v/52v but plan-comparison listings), 'estimated tax payment tracker' 354 (no views), 'caregiver tax deductions' 13 (max 42v), '1099 income tracker' 3386 (crowded), 'daycare tax statement' 214 (provider-side, crowded), 'medicare explained guide' 29 (1 comp 480v), 'medicare supplement rate comparison' / 'elderly parent dependent tax' / 'medicare agent business plan' 0.",
+  "product": "13-tab xlsx BLANK+SAMPLE (Dashboard, Setup with 2026 limits, People 13th-birthday + adult self-care/8h rules, Providers W-10 flags, Payments 500 rows with overnight camp/13th birthday split/ineligible provider/8-hour/other year/receipt checks, FSA Claims follow-up, Paychecks balance, FSA vs Credit with 2026 phaseout 50%->20% + next-year planner, Aging Parent Check, Year-End Summary, What Counts) + 13-page fillable PDF Letter+A4 + 4 DOCX letters + Start Here. Facts verified 2026-12-13: Pub 503 (2026) DCAP $7,500/$3,750 MFS, credit 50%->20%, $3,000/$6,000; 2026 Form 2441 instructions phaseout table.",
+  "images": 9,
+  "files": "1 ZIP (450 KB)",
+  "gumroad_url": "https://korichii.gumroad.com/l/qesizk"
+ },
+ {
+  "date": "2026-12-13",
+  "platform": "gumroad",
+  "id": "Z_D3hPsNQQjunj75XZifUA==",
+  "short_url": "https://korichii.gumroad.com/l/qesizk",
+  "price": 14.99,
+  "title_hint": "Dependent Care FSA Tracker 2026-2027 - Kids and Aging Parent"
+ },
+ {
+  "date": "2026-12-13",
+  "feedback": {
+   "yesterday_listing": 4638442689,
+   "yesterday_views": 0,
+   "yesterday_favs": 0,
+   "newest_5": {
+    "4638442689": "0v/0f",
+    "4637666586": "0v/0f",
+    "4636845097": "0v/0f",
+    "4635980329": "0v/0f",
+    "4635110095": "1v/0f"
+   },
+   "traction": "4614670613 Medigap vs MA calculator 146v; 4607917182 agent toolkit 33v; 4615464135 agent cheat sheet 32v; 4606213566 plan comparison 27v; 4611072459 Medicaid planning 16v; 4620031296 client intake 12v. Estate/payee/trustee/guardian line 12-09..12-12 all 0 views so far (not yet 7 days).",
+   "sales_24h": "none (Etsy last receipt 2026-12-08 Senior Benefits; Gumroad /v2/sales empty)"
+  },
+  "rewrites": [
+   {
+    "listing_id": 4600802120,
+    "keyword": "debt snowball spreadsheet",
+    "total_results": 14617,
+    "related_keyword": "viewed comps: Debt Snowball Spreadsheet... 59142v/1665fav, 23646v/657fav, 14983v/349fav, 8016v, 3462v - phrases Debt Payoff Tracker, Avalanche Calculator, Debt Free Planner, Credit Card Payoff, Debt Free Date",
+    "old_title": "2027 Debt Payoff Planner Spreadsheet, Snowball vs Avalanche Calculator for Excel & Google Sheets, Debt Tracker + Printables",
+    "new_title": "Debt Snowball Spreadsheet 2027, Debt Payoff Tracker, Debt Avalanche Calculator, Debt Free Planner, Credit Card Payoff, Excel Google Sheets",
+    "new_tags": "debt snowball sheet,debt payoff tracker,debt payoff planner,avalanche calculator,debt free planner,credit card payoff,debt free date,loan payoff tracker,snowball method,debt tracker excel,google sheets debt,pay off debt 2027,money goals 2027"
+   }
+  ],
+  "failures": []
  }
 ]
