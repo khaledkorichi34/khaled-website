@@ -3431,5 +3431,57 @@
     "new_tags": "monthly budget,budget planner,bill tracker,expense tracker,debt payoff tracker,savings challenge,budget binder,finance planner,savings tracker,budget printable,money planner,undated planner,debt snowball"
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "listing_id": 4640708509,
+  "title": "Insurance Agent Book of Business, Insurance Agent CRM Spreadsheet, Policy Renewal Tracker, Commission Tracker, Excel Google Sheets",
+  "price": 14.99,
+  "niche": "insurance agent business tools (sibling of the Medicare Agent Planner that sold on 2026-12-15) + tax-season 1099 check",
+  "keyword": "insurance agent book of business",
+  "total_results": 72,
+  "best_competitor_views": 5113,
+  "taxonomy_id": 12476,
+  "competitors_note": "Viewed comps: 1511610891 5113v/147fav $25 (Sheets tracker), 4519264705 389v/15fav $24 (HTML app), 4541968175 232v/5fav $7.99 (27-tab CRM), 4489945204 176v/9fav $9.99 (AI prompts), 4606319865 70v $16.99. Median $16.99 -> cap $14.99. Other keywords checked: medicare agent planner 58 (ours sold; comps 190v/389v), medicare lead tracker 18 (ours exists), medicare book of business 19 (only one viewed comp), insurance agent business plan 41 (flyers), turning 65 medicare checklist 78 (no 50v comps except 65/91/113 mostly old; crowded with ours), tax document checklist retiree 6 (all 0-3v), final expense agent tracker 27 (one 90v), insurance agent ce tracker 4 (0-6v), insurance agent goal planner 20 (one 3662v old, rest <150), medicare agent scripts 17 (ours exists), life insurance agent planner 69 (mostly marketing templates), insurance agent tax deductions 2 (ours), irmaa appeal 14 (max 44v relevant), insurance renewal tracker 444.",
+  "product": "11-tab xlsx BLANK+SAMPLE (Dashboard 15 KPIs + monthly chart, Clients with review due/OVERDUE, Policies with policy year, commission now first-year vs renewal, next anniversary, RENEWS IN n DAYS, CHARGEBACK RISK, NO PAYMENT YET; Commissions log; Cross-Sell map 8 product types; Renewal Calendar 12 months; Book Value persistency, carrier/product concentration, pie, 3-yr renewal projection, optional value multiple; 1099 Check per carrier MATCHES/CHECK/EXPECT A 1099; Year-End checklist; Settings) + 10 printable pages Letter+A4 + Start Here. Fact verified 2026-12-15 at irs.gov (i1099mec Rev. Dec 2026): 1099-NEC furnish by Jan 31; minimum $2,000 for tax years after 2025 (was $600).",
+  "images": 9,
+  "files": "1 ZIP (311 KB)",
+  "gumroad_url": "https://korichii.gumroad.com/l/saxkub"
+ },
+ {
+  "date": "2026-12-15",
+  "platform": "gumroad",
+  "id": "jI2zvYDRPNq6xOBMXtjYaw==",
+  "short_url": "https://korichii.gumroad.com/l/saxkub",
+  "price": 16.99,
+  "title_hint": "Insurance Agent Book of Business"
+ },
+ {
+  "date": "2026-12-15",
+  "feedback": {
+   "yesterday_listing": 4639885613,
+   "yesterday_views": 0,
+   "yesterday_favs": 0,
+   "newest_5": {
+    "4639885613": "0v/0f",
+    "4639163011": "0v/0f",
+    "4638442689": "1v/0f",
+    "4637666586": "0v/0f",
+    "4636845097": "0v/0f"
+   },
+   "traction": "SALE: 4616259410 Medicare Agent Planner 2027 sold $12.99 on 2026-12-15 (only 2 views; title/tags rewritten 12-03). 4614670613 Medigap vs MA calculator 146v (flat); 4615464135 agent cheat sheet 34v; 4607917182 33v; 4606213566 28v. Estate/payee/trustee line 12-08..12-14 still 0-1 views; 12-08 payroll 1v after 7 days, 12-09 rep payee 0v -> do not repeat those exact keywords. Agent business tools convert (2 of the shop's 3 recent sales are agent/benefits paperwork with 1-2 views).",
+   "sales_24h": "Etsy receipt 4283866838: Medicare Agent Planner 2027 (listing 4616259410) $12.99, buyer first name Michaele, 2026-12-15 ~00:28 UTC. Gumroad /v2/sales empty. Khaled notified (SendUserMessage + push)."
+  },
+  "rewrites": [
+   {
+    "listing_id": 4602160402,
+    "keyword": "net worth tracker spreadsheet",
+    "total_results": 7651,
+    "related_keyword": "viewed comps: Net Worth Tracker Spreadsheet for Google Sheets | Assets & Liabilities | Net Worth Calculator | Financial Dashboard | Net Worth Statement 8020v/105fav; others 67v, 33v, 28v; phrases assets and liabilities, net worth calculator, financial dashboard, wealth tracker",
+    "old_title": "2027 Net Worth Tracker Spreadsheet for Excel & Google Sheets, Monthly Assets and Debts Tracker, Money Goal Planner + Printables",
+    "new_title": "Net Worth Tracker Spreadsheet 2027, Assets and Liabilities Tracker, Net Worth Calculator, Monthly Wealth Dashboard, Excel Google Sheets",
+    "new_tags": "net worth tracker,net worth calculator,assets liabilities,wealth tracker,financial dashboard,net worth statement,debt tracker sheet,2027 money goals,emergency fund,personal finance,savings tracker,money spreadsheet,balance sheet"
+   }
+  ]
  }
 ]
