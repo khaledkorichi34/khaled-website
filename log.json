@@ -3483,5 +3483,58 @@
     "new_tags": "net worth tracker,net worth calculator,assets liabilities,wealth tracker,financial dashboard,net worth statement,debt tracker sheet,2027 money goals,emergency fund,personal finance,savings tracker,money spreadsheet,balance sheet"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "listing_id": 4641567478,
+  "title": "Life Insurance Agent Planner 2027, Insurance Agent Planner, Final Expense Agent Tracker, Pending Business, Commission Chargeback Tracker",
+  "price": 14.99,
+  "niche": "insurance agent business tools (life / final expense sibling of the Medicare Agent Planner that sold 12-15) + tax-season 1099 check",
+  "keyword": "life insurance agent planner",
+  "total_results": 70,
+  "best_competitor_views": 3662,
+  "taxonomy_id": 12476,
+  "competitors_note": "Viewed planner/tracker comps: 1075285855 3662v/93fav $29.99 (printable worksheets, shop 12927261), 4519341688 365v/13fav $14.99, 4519264705 392v $24 (HTML app), 4528575111 284v $9.90, 4595330394 137v/3fav $12.99 (all-in-one PDF planner with SS pay days), 4599415789 134v/6fav $33.99 (Sheets planner), 4576219314 63v $15.99. Median $15.99 -> cap $14.99. None has a pending-business/underwriting tracker with next-step flags, advance/unearned-chargeback math or SS draft dates in a spreadsheet. Other keywords checked: insurance agent sales tracker 143 (crowded, ours there), life insurance needs analysis 4 (max 47v), estimated tax payment tracker 364 (all 0-31v), insurance agent mileage log 11 (one 286v, ours there), medicare welcome packet 2 (4v), insurance agent referral program 1, insurance client review checklist 5 (max 12v), inherited ira tracker 5 (max 10v), home improvement cost basis 19 (one relevant 103v), charitable donation tracker 197 (all <60v new), tax organizer for seniors 41 (all <15v), final expense agent planner 12 (137v/90v - fails 2-shop test only narrowly), medicare summary notice tracker 2, explanation of benefits tracker 2.",
+  "product": "12-tab xlsx BLANK+SAMPLE (Dashboard 16 KPIs + action list + monthly chart; Goal Math work-back + what moves the needle + pace; weekly Activity; Pending Business with NEXT STEP flags CHASE APS/STUCK/DELIVER/CONFIRM 1ST DRAFT/FREE LOOK/CHARGEBACK RISK, advance + unearned-at-risk; Commission Log; SS Draft Dates 2027 calendar + per-client draft dates + safe fixed day; Lead Spend + Lead ROI; Licenses & CE; 1099 Check & Year-End) + 36-page printable planner Letter+A4 with clickable contents + START HERE. Verified 2026-12-16: SSA Pub 05-10031 2027 schedule (2nd/3rd/4th Wed by birth date, 3rd for pre-May-1997 or SS+SSI, SSI 1st; weekend -> Friday before, holiday -> previous non-holiday day, ssa.gov kc page).",
+  "images": 9,
+  "files": "1 ZIP (480 KB)",
+  "gumroad_url": "https://korichii.gumroad.com/l/qtlhzp"
+ },
+ {
+  "date": "2026-12-16",
+  "platform": "gumroad",
+  "id": "6BQzorvXxCugIMhdN7Tpmw==",
+  "short_url": "https://korichii.gumroad.com/l/qtlhzp",
+  "price": 16.99,
+  "title_hint": "Life Insurance Agent Planner 2027 - Spreadsheet + Printable Planner"
+ },
+ {
+  "date": "2026-12-16",
+  "feedback": {
+   "yesterday_listing": 4640708509,
+   "yesterday_views": 0,
+   "yesterday_favs": 0,
+   "newest_5": {
+    "4640708509": "0v/0f",
+    "4639885613": "0v/0f",
+    "4639163011": "0v/0f",
+    "4638442689": "2v/0f",
+    "4637666586": "0v/0f"
+   },
+   "traction": "4614670613 Medigap vs MA calculator 146v (flat); 4615464135 agent cheat sheet 34v; 4616259410 Medicare Agent Planner 4v (sold 12-15). 7-day check: 12-09 rep payee and 12-08 payroll still 0-1v -> do not repeat. Guardianship 2v.",
+   "sales_24h": "none (Etsy last receipt 4283866838 on 2026-12-15 ~00:28 UTC, >24h, already reported; Gumroad /v2/sales empty)"
+  },
+  "rewrites": [
+   {
+    "listing_id": 4587044270,
+    "keyword": "savings challenge printable",
+    "total_results": 51307,
+    "related_keyword": "viewed comps: 2027 Friday Savings Challenge Printable 37947v/256fav; 2027 Savings Challenge Printable, 52 Week Money Challenge, 100 Envelope Challenge 26086v/613fav; 1962v, 1996v, 1071v; phrases 52 week money challenge, 100 envelope challenge, 10k savings, no spend, biweekly",
+    "old_title": "Savings Challenge Printable Bundle, 52 Week, 100 Envelope & No Spend Trackers",
+    "new_title": "Savings Challenge Printable 2027 Bundle, 52 Week Money Challenge, 100 Envelope Challenge, 10k Savings Tracker, No Spend Challenge, Biweekly",
+    "new_tags": "savings challenge,2027 savings,52 week challenge,100 envelope,money challenge,savings tracker,no spend challenge,10k savings tracker,1000 savings,biweekly savings,cash stuffing,emergency fund,kids savings"
+   }
+  ],
+  "failures": []
  }
 ]
