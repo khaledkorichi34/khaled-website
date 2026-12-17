@@ -3536,5 +3536,58 @@
    }
   ],
   "failures": []
+ },
+ {
+  "date": "2026-12-17",
+  "listing_id": 4642426379,
+  "title": "Medicare Cost Tracker 2027, Medicare Spreadsheet, Part D Tracker, Medical Expense Log for Taxes, Health Cost Tracker for Seniors, Excel",
+  "price": 8.99,
+  "niche": "Tax-season / new-year money paperwork for the 60+ Medicare buyer - yearly Medicare cost tracker (premiums, care costs, Part D $2,400 cap, MSN/EOB check before paying, SSA-1099 premium check, medical expense total for Schedule A); sibling of the Medigap calculator (only real traction)",
+  "keyword": "medicare cost tracker",
+  "total_results": 35,
+  "best_competitor_views": 193,
+  "taxonomy_id": 12476,
+  "competitors_note": "Viewed comps: 4601245362 health insurance comparison w/ Medicare tab 193v $9 (shop 22271240), 4594537142 plan comparison 166v $1.99, 4566638967 MA & Part D calculator 131v AUD6.49, 4626471338 Medicare 2027 premium & plan cost planner 60v $29, 4582730715 Part D tracker 51v $7.99, 4599856133 50v $11.99, 4557275571 48v $12. Median ~$9 -> $8.99. Exact 'Medicare Cost Tracker' listings (4629809487 $19.99, 4625138071 $29) have 0-1 views. None checks MSN/EOB before paying, handles couples on two paths, or does SSA-1099/tax summary.",
+  "product": "9-tab xlsx BLANK+SAMPLE (Dashboard, Settings, Premiums 12-month, Care Costs 300 rows w/ status, Part D Cap per person, Deductibles + Part A benefit periods, Statements MSN/EOB check w/ appeal countdown, Tax Time SSA-1099 check + medical expense total + itemize check) + 12-page large-print fillable PDF Letter+A4 + START HERE",
+  "facts_verified": "medicare.gov 2026-12-17: 2027 Part B $209.40, Part B deductible $292, Part A deductible $1,776, days 61-90 $444, Part D max deductible $700, Part D OOP cap $2,400 (2026: $2,100/$615); irs.gov Topic 502 7.5% AGI; Pub 502 Part B/D premiums medical expense, premium-free Part A not",
+  "gumroad_url": "https://korichii.gumroad.com/l/oqawjk",
+  "other_keywords_checked": "insurance agent goal planner (22; viewed comps 3662/149/90/79 but near-duplicate of 12-16 planner), insurance agent business plan (41, mostly flyers), medicare annual review (15, max 31v - fails), insurance agent tax deductions (2, ours), tax preparer client tracker (113; 623/445/206v but ~45 new 0-view copies in 6 weeks), loan signing agent tracker (461 - flooded), financial advisor client tracker (37; 67/65/56v, $24-34 - possible future), financial advisor planner (524, mostly gifts), insurance agent referral tracker (7, max 70v), medicare premium tracker (10; 218/60v), insurance agent client review (42, viewed are Canva/realtor), plan g vs plan n (1), medicare supplement comparison (7, max 50v), medigap rate increase (0), senior tax deduction (36, max 27v - fails), retiree tax organizer (9, max 3v - fails), tax preparer intake form (133; 5439/2640/2145v - big demand but crowded), medicare summary notice (4, max 10v - fails)"
+ },
+ {
+  "date": "2026-12-17",
+  "platform": "gumroad",
+  "id": "TDFEuIgYXDqziJKqeMafIA==",
+  "short_url": "https://korichii.gumroad.com/l/oqawjk",
+  "price": 10.99,
+  "title_hint": "Medicare Cost Tracker 2027 - Premiums, Bills, Part D Cap and Tax Time"
+ },
+ {
+  "date": "2026-12-17",
+  "feedback": {
+   "yesterday_listing": 4641567478,
+   "yesterday_views": 0,
+   "yesterday_favs": 0,
+   "newest_5": {
+    "4641567478": "0v/0f",
+    "4640708509": "0v/0f",
+    "4639885613": "0v/0f",
+    "4639163011": "1v/0f",
+    "4638442689": "3v/0f"
+   },
+   "traction": "4614670613 Medigap vs MA calculator 146v (flat); 4615464135 agent cheat sheet 34v; 4607917182 33v; 4606213566 28v; 4611072459 17v; 4616259410 Medicare Agent Planner 4v (sold 12-15). 7-day check: 12-10 successor trustee 0v, 12-11 form 1041 0v -> do not repeat estate-admin keywords.",
+   "sales_24h": "none (Etsy last receipt 4283866838 on 2026-12-15, ~56h before this run; Gumroad /v2/sales empty)"
+  },
+  "rewrites": [
+   {
+    "listing_id": 4601514620,
+    "keyword": "sinking funds spreadsheet",
+    "total_results": 11179,
+    "related_keyword": "viewed comps: Sinking Funds Spreadsheet, Savings Goals Tracker 595v/23fav, 238v, 215v sinking funds tracker / monthly savings planner, 64v, 58v, 54v; phrases sinking funds tracker, savings goal tracker, annual bills, irregular expenses, per paycheck",
+    "old_title": "2027 Sinking Funds Planner Spreadsheet for Excel & Google Sheets, Annual Bills Tracker, Savings by Paycheck + Printables",
+    "new_title": "Sinking Funds Spreadsheet 2027, Sinking Funds Tracker, Savings Goal Tracker, Annual Bills Planner, Irregular Expenses, Per Paycheck, Excel",
+    "new_tags": "sinking funds,sinking fund tracker,savings goal tracker,annual bills planner,irregular expenses,yearly bills,per paycheck savings,savings planner,2027 budget,emergency fund,christmas fund,google sheets budget,money planner"
+   }
+  ],
+  "failures": []
  }
 ]
