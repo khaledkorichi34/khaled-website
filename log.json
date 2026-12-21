@@ -3735,5 +3735,72 @@
    }
   ],
   "failures": []
+ },
+ {
+  "date": "2026-12-21",
+  "listing_id": 4645308670,
+  "title": "Final Expense Social Media Posts, Burial Insurance Posts, Life Insurance Agent Instagram Templates, Facebook Posts, Captions",
+  "price": 14.99,
+  "niche": "insurance agent marketing - final expense / burial insurance social media kit (sibling of life agent planner 9v and Medicare FB posts 8v; agent line converts)",
+  "keyword": "final expense social media posts",
+  "total_results": 7,
+  "best_competitor_views": 169,
+  "taxonomy_id": 12486,
+  "competitors_note": "final expense social media posts (7) / final expense canva templates (9): 4344129401 38 insurance Canva templates 169v/10fav $15.99 (shop 10321447), 4538776826 100+ burial/funeral/life Canva posts 143v/8fav $20 (shop 61657932), 4343954758 flyer 93v $8.88 (10321447), 4586464490 30 EN+ES posts 16v $14.99, 4642474728 100 posts 10v AUD10, 4622316608 48 posts 3v $34. All Canva-link only, mostly generic insurance. Median of viewed ~$15.99 -> cap $14.99. Ours adds: final-expense-only copy, PNG + editable PPTX, 60 captions + DM scripts, fillable 'My Final Wishes' client worksheet Letter+A4, 12-week posting & leads planner xlsx BLANK+SAMPLE.",
+  "other_keywords_checked": {
+   "final expense agent planner": "13 results; 141v/90v comps but ours (life agent planner) already targets it",
+   "insurance agent goal planner": "23; one 3663v old planner, rest <150v and new copies",
+   "tax preparer social media posts": "379; big demand (1-4k views) but crowded",
+   "insurance agent tax deductions": "2 results, 0-1v (no demand)",
+   "tax preparer client tracker": "119; flooded by new 0-40v copies",
+   "tax season instagram posts": "420; crowded",
+   "tax preparer intake form": "139; viewed comps old, many new copies",
+   "final expense agent scripts": "6; max 21v",
+   "medicare advantage oep posts": "1 result 3v",
+   "life insurance facebook posts": "53; 100-4770v but many shops, all old"
+  },
+  "images": 8,
+  "files": "1 ZIP (60 post PNG, 15 story PNG, FB cover, 3 PPTX, caption DOCX, worksheet PDF Letter+A4, planner xlsx BLANK+SAMPLE, Start Here PDF)",
+  "gumroad_url": "https://korichii.gumroad.com/l/icksap"
+ },
+ {
+  "date": "2026-12-21",
+  "platform": "gumroad",
+  "id": "3ln42T13j0oTxXqI7dKhbA==",
+  "short_url": "https://korichii.gumroad.com/l/icksap",
+  "price": 16.99,
+  "title_hint": "Final Expense Social Media Kit - 60 Posts, Stories, Captions, Client Worksheet and Planner"
+ },
+ {
+  "date": "2026-12-21",
+  "feedback": {
+   "yesterday_listing": 4643973076,
+   "yesterday_views": 0,
+   "yesterday_favs": 0,
+   "note": "no 2026-12-20 entry in log (that run did not log a product); last logged product = 12-19 Valentine kit",
+   "newest_5": {
+    "4643973076": "0v/0f",
+    "4643225222": "0v/0f",
+    "4642426379": "0v/0f",
+    "4641567478": "9v/0f",
+    "4640708509": "1v/0f"
+   },
+   "traction": "4614670613 Medigap vs MA calculator 147v (flat); 4615464135 agent cheat sheet 34v; 4641567478 life agent planner 9v in 5 days (agent line); 4616259410 Medicare Agent Planner 8v (sold 12-15); 4627409455 Medicare FB posts 8v. 7-day check: 12-14 surviving spouse and 12-13 dependent care FSA still ~0v - do not repeat.",
+   "unlogged_listings_seen": "Active listings created 12-18..12-20 that this routine did not log (another process?): 4643345540 Medicare OEP tracker, 4643356471 T65 seminar kit, 4643357665 IRMAA appeal kit, 4643820046 Part D tracker, 4643827457 AEP countdown, 4643821964 D-SNP tracker, 4644793417 Medicare Agent Bundle $39.99, 4644849484 fennec fox coloring book $3.99 (3v).",
+   "sales_24h": "none (Etsy last receipt 4283866838 on 2026-12-15, already reported; Gumroad /v2/sales after 2026-12-19 empty)"
+  },
+  "rewrites": [
+   {
+    "listing_id": 4620833226,
+    "keyword": "medicare appeal letter",
+    "total_results": 25,
+    "related_keyword": "insurance denial appeal letter (172; viewed comps 216v prior auth toolkit, 141v denial appeal letter template, 76v health insurance denial appeal letter templates, 62v medical necessity appeal letter, 56v appeal tracker)",
+    "old_title": "Medicare Appeal Kit, Medicare Denial Appeal Letter Template, Insurance Appeal Tracker, Prior Authorization Denied, Fillable PDF & Excel",
+    "new_title": "Medicare Appeal Letter Kit, Insurance Denial Appeal Letter, Prior Authorization Denied, Doctor Support Letter, Appeal Tracker Excel",
+    "new_tags": "medicare appeal,medicare denial,appeal letter,insurance denial,insurance appeal,denied claim appeal,prior auth denial,medical necessity,claim denial letter,part d appeal,medicare advantage,appeal tracker,caregiver binder",
+    "views_before": 3
+   }
+  ],
+  "failures": []
  }
 ]
