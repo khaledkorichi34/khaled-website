@@ -3802,5 +3802,60 @@
    }
   ],
   "failures": []
+ },
+ {
+  "date": "2026-12-22",
+  "listing_id": 4646082957,
+  "title": "Tax Preparer Social Media Posts 2027, Tax Season Instagram Templates, Tax Prep Posts with Captions, Accountant Posts, Client Checklist",
+  "price": 11.99,
+  "niche": "tax-season window: tax preparer marketing kit (business buyer like the agent line; 60 posts + 15 stories + FB cover PNG/PPTX, caption library + 10 DM scripts DOCX, 3-page fillable client tax document checklist Letter+A4, 12-week Posting & Leads Planner xlsx BLANK+SAMPLE)",
+  "keyword": "tax preparer social media posts",
+  "total_results": 378,
+  "best_competitor_views": 3673,
+  "taxonomy_id": 12486,
+  "competitors_note": "Viewed comps: 4407573538 60 Canva flyers/posts 3673v/192fav $7 (shop 28585208); 1559924848 145 posts with captions 3146v/146fav $9.64 (43257039); 1238258099 2217v $46; 1301046182 30 engagement posts 1543v/118fav $12 (36188423); 1381491654 31 posts+stories+ideas+hashtags 1230v/60fav $13.50 (28686811); 1841213789 1029v $36.35. Median price of 32 comps with 50+ views = $12.00 -> $11.99. All are Canva links; none has dated IRS deadlines, captions per post + DM scripts, a client checklist or a leads planner. Sibling keyword 'tax preparer captions' = 9 results (1170v/3146v from shop 43257039).",
+  "facts_verified": "irs.gov 2026-12-22: Pub 509 (2027) - Jan 15 2027 final 2026 estimated tax; W-2 and 1099-NEC due Feb 1 2027; Apr 15 2027 file/pay + 1st 2027 ES; Jun 15, Sep 15 ES; Oct 15 2027 extended deadline. EITC/ACTC refunds cannot be issued before mid-February (irs.gov refund page).",
+  "images": 9,
+  "files": "1 ZIP 4.99 MB",
+  "gumroad_url": "https://korichii.gumroad.com/l/kdcow"
+ },
+ {
+  "date": "2026-12-22",
+  "platform": "gumroad",
+  "id": "0XYZs8seRuh8PjJiMKTEBA==",
+  "short_url": "https://korichii.gumroad.com/l/kdcow",
+  "price": 13.99,
+  "title_hint": "Tax Preparer Social Media Posts 2027 - 60 Posts, Stories, Captions, Client Checklist and Planner"
+ },
+ {
+  "date": "2026-12-22",
+  "feedback": {
+   "yesterday_listing": 4645308670,
+   "yesterday_views": 0,
+   "yesterday_favs": 0,
+   "newest_5": {
+    "4645308670": "0v/0f",
+    "4643973076": "1v/0f",
+    "4643225222": "0v/0f",
+    "4642426379": "0v/0f",
+    "4641567478": "9v/0f"
+   },
+   "traction": "4614670613 Medigap vs MA calculator 148v; 4607917182 Medicare agent toolkit 33v; 4641567478 life agent planner 9v; 4616259410 Medicare Agent Planner 8v. 7-day check: 12-15 book of business / 12-16 life planner / 12-17 cost tracker mostly 0v (life planner 9v the exception).",
+   "sales_24h": "YES - Etsy receipt 4291120613 (2026-12-22 01:44 UTC): Aging Parent Driving Safety Kit (4605473817) $5.99, buyer Jody; listing had only 1 view. Second consumer aging-parent printable to sell with ~1 view (after senior benefits tracker 12-08). Gumroad /v2/sales empty.",
+   "keywords_failed": "personal care agreement (205, ours already exists 4645914369 created today by another process), caregiver timesheet (261, ours), assisted living comparison (121, ours, flooded), long term care insurance claim (20, all <25v), medicaid application checklist (20, max 33v), ssdi application (41, ok demand but crowded by one shop), hospital discharge checklist (459, flooded 0-30v), claiming parent as dependent (3, <6v), tax preparer client tracker (121, flooded daily copies, two 486/639v), insurance agent tax deductions (2, ours), tax preparer flyer (1594 > limit)"
+  },
+  "rewrites": [
+   {
+    "listing_id": 4586792053,
+    "keyword": "2027 goal setting workbook",
+    "total_results": 3609,
+    "note": "flooded by same-week copies; viewed comps 63v/55v/49v use 'New Year Reset Planner', 'Wheel of Life', 'Year in Review', 'Word of the Year', 'Habit Tracker'",
+    "old_title": "2027 Goal Setting Workbook Printable, New Year Planner PDF",
+    "new_title": "2027 Goal Setting Workbook Printable, New Year Reset Planner, Wheel of Life, Year in Review 2026, Word of the Year, Habit Tracker PDF",
+    "new_tags": "2027 goal setting,goal workbook,new year reset,wheel of life,year in review,word of the year,goal planner 2027,habit tracker,new year goals,bucket list 2027,quarterly goals,letter to future me,goal setting pdf",
+    "views_before": 0
+   }
+  ],
+  "failures": []
  }
 ]
