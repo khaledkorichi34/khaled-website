@@ -3857,5 +3857,63 @@
    }
   ],
   "failures": []
+ },
+ {
+  "date": "2026-12-23",
+  "listing_id": 4646878354,
+  "title": "Tax Preparer Engagement Letter Template, Tax Engagement Letter, CPA Engagement Letter, Bookkeeping Engagement Letter, Tax Client Tracker",
+  "price": 14.99,
+  "niche": "tax-season window: tax preparer practice forms (sibling of 12-22 tax preparer posts; 7 editable DOCX engagement letters A-G + fee schedule + clause library + client checklist, Engagement & E-File Tracker xlsx BLANK+SAMPLE with letter status, Form 8879 check, keep-until, fees, 7216 consent log, dashboard; Start Here guide Letter+A4; SAMPLE PDF)",
+  "keyword": "tax preparer engagement letter",
+  "total_results": 47,
+  "best_competitor_views": 873,
+  "taxonomy_id": 1874,
+  "competitors_note": "Viewed comps: 1425086419 1-page Word letter 873v/18fav $5.99 and 1413184720 S corp letter 234v/5fav $6.99 (shop 22034954); 4445226509 intake+onboarding bundle 433v/19fav $7.99 (8648388); 1827800441 six CPA letters by form type 362v/10fav $14.99 and 4399757452 112v $24 (51474859); 4424623982 223v/5fav $19 (55315001); 4576790680 91v $15.58; 1897935063 76v $2.99; 4546011526 51v $16. Median of 9 viewed comps = $14.99. Comps are Word-only letters; none has a disengagement/renewal/notice letter set, a tracker, or 8879/7216 handling. ~15 new bundle copies since Nov all 0-14v.",
+  "keywords_checked": "bookkeeper social media posts (278; many 500-4500v comps - good future sibling), spanish tax preparer posts (7, all <10v), tax client intake form (207; comps 2242/1976/1985/2157/2662v but flooded with daily copies), tax preparer engagement letter (47, chosen), bookkeeping client onboarding (726), tax preparer price list (5, one viewed comp - fails), form 7216 consent (5, max 91v - fails), tax preparer due diligence (45; comps 1424/1570/1685v but cheap $2-6 and fact-heavy), tax return status tracker (28, one 230v comp - fails)",
+  "facts_verified": "irs.gov 2026-12-23: Form 8879 - not transmitted until ERO has signed form; ERO keeps it 3 years from return due date or IRS received date, whichever later; not sent to IRS. IRM 20.1.6.5.1/20.1.6.5.4 - IRC 6107(a) copy to taxpayer no later than presented for signature; 6107(b) keep copy or list 3 years after close of return period. Rev. Proc. 2013-14 (IRB 2013-3): 7216 consent separate document, paper >=12-point on >=8.5x11, default 1 year if no duration, mandatory wording in sec 5.04 (NOT reproduced in the kit - buyers told to use software/IRS wording).",
+  "images": 9,
+  "files": "1 ZIP 547 KB",
+  "gumroad_url": "https://korichii.gumroad.com/l/bdpdi"
+ },
+ {
+  "date": "2026-12-23",
+  "platform": "gumroad",
+  "id": "-1xQFlf-CtUKZaW7S0v8mQ==",
+  "short_url": "https://korichii.gumroad.com/l/bdpdi",
+  "price": 16.99,
+  "title_hint": "Tax Preparer Engagement Letter Kit - 7 Editable Letters, Fee Schedule and Client Tracker"
+ },
+ {
+  "date": "2026-12-23",
+  "feedback": {
+   "yesterday_listing": 4646082957,
+   "yesterday_views": 0,
+   "yesterday_favs": 0,
+   "newest_5": {
+    "4646082957": "0v/0f",
+    "4645308670": "0v/0f",
+    "4643973076": "1v/0f",
+    "4643225222": "0v/0f",
+    "4642426379": "0v/0f"
+   },
+   "traction": "4614670613 Medigap vs MA calculator 148v; 4634286984 hospice med rec 4v SOLD 12-22; 4605473817 driving kit 13v (sold 12-22). 7-day check: 12-16 life agent planner / 12-17 Medicare cost tracker / 12-18 winter posts all ~0v.",
+   "sales_24h": "YES - Etsy receipt 4291730028 (2026-12-22 18:18 UTC): Hospice Medication Reconciliation toolkit (4634286984) $8.99, buyer Brook; listing had 4 views. Reported to Khaled in Arabic with thank-you text. Gumroad /v2/sales empty. (Jody 12-22 01:44 UTC sale was reported yesterday.)",
+   "note": "Hospice med rec sibling keywords (controlled substance count log, medication reconciliation form) are already in our 4634286984 title, so not eligible as new products."
+  },
+  "rewrites": [
+   {
+    "listing_id": 4605473989,
+    "keyword": "tax document checklist",
+    "total_results": 1314,
+    "note": "flooded by daily new copies (top 60 by relevance all 0-9v except one 100v); related 'medical expense tracker for taxes' 268 results with viewed comps 3828v 'Tax Season Organizer Bundle, Tax Prep Checklist Spreadsheet', 3132v 'Tax Deductions Tracking Sheet', 770v",
+    "old_title": "Tax Document Checklist Spreadsheet, 2027 Tax Season Organizer, Medical Expense Tracker, Donation Log, Mileage Log, Excel Google Sheets",
+    "new_title": "Tax Season Organizer Spreadsheet 2027, Tax Prep Checklist, Tax Document Checklist, Medical Expense Tracker for Taxes, Donation Log, Excel",
+    "new_tags": "tax organizer,tax season organizer,tax prep checklist,tax document list,medical expense log,donation tracker,tax deduction log,mileage log taxes,tax prep spreadsheet,w2 1099 tracker,tax checklist 2027,family tax binder,receipt tracker",
+    "views_before": 0
+   }
+  ],
+  "failures": [
+   "WebFetch of irs.gov rp-13-14.pdf needed approval (timed out); used IRB 2013-03 page instead. Shell cannot reach irs.gov (proxy 403)."
+  ]
  }
 ]
