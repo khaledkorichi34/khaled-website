@@ -3915,5 +3915,77 @@
   "failures": [
    "WebFetch of irs.gov rp-13-14.pdf needed approval (timed out); used IRB 2013-03 page instead. Shell cannot reach irs.gov (proxy 403)."
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "listing_id": 4647643327,
+  "title": "Tax Preparer Due Diligence Kit, Form 8867 Checklist, EITC Due Diligence Tracker, Tax Office Forms, Client Interview Worksheets, Excel PDF",
+  "price": 10.99,
+  "niche": "tax-season window: tax preparer practice forms (sibling of 12-22 posts / 12-23 engagement letters; Form 8867 due diligence: tracker xlsx BLANK+SAMPLE with Returns Log status/keep-until/penalty exposure, Interview Log, Documents Index, Inquiries, Retention, Dashboard; 14-page fillable PDF Letter+A4 with EIC/CTC/AOTC/HOH/Schedule C worksheets, doc checklist, inquiry log, file cover sheet, reviewer sign-off, SAMPLE EIC; editable DOCX + office procedure)",
+  "keyword": "tax preparer due diligence",
+  "total_results": 45,
+  "best_competitor_views": 1570,
+  "taxonomy_id": 1874,
+  "competitors_note": "Viewed comps: 1423872321 Google Docs checklist 1570v/56fav $1.97 (41405164); 1658803377 training 1425v/64fav $5.99 (31425455); 4600709917 mock returns+DD workbook 497v $20.26 (55034314); 4419182954 toolkit 466v $10.95 (16948633); 4445226509 436v $7.99 (8648388); 1884904351 411v $5.99 (43257039); 4586515423 EITC DD checklist 7-page 112v $5 (68333081). Median of viewed comps ~$10.47 -> $10.99. None has a per-return tracker with keep-until date + filled sample.",
+  "facts_verified": "irs.gov Instructions for Form 8867 (Rev. Nov 2026), read 2026-12-24: benefits EIC/CTC-ACTC-ODC/AOTC/HOH; 4 requirements; records 3 years from later of due date (no ext) and filed / presented for signature / given to signing preparer; penalty $665 per failure for returns filed in 2027; new AOTC SSN requirements from 2026.",
+  "gumroad_url": "https://korichii.gumroad.com/l/dmgysu",
+  "images": 9,
+  "files": "1 ZIP (6 files)"
+ },
+ {
+  "date": "2026-12-24",
+  "platform": "gumroad",
+  "id": "UoVQnXIalTguJ5erZL4zYQ==",
+  "short_url": "https://korichii.gumroad.com/l/dmgysu",
+  "price": 12.99,
+  "title_hint": "Tax Preparer Due Diligence Kit - Form 8867 Tracker and Interview Worksheets"
+ },
+ {
+  "date": "2026-12-24",
+  "feedback": {
+   "yesterday_listing": 4646878354,
+   "yesterday_views": 1,
+   "yesterday_favs": 0,
+   "newest_5": {
+    "4646878354": "1v/0f",
+    "4646082957": "0v/0f",
+    "4645308670": "0v/0f",
+    "4643973076": "1v/0f",
+    "4643225222": "0v/0f"
+   },
+   "traction": "4614670613 Medigap calculator still top; 4641567478 life agent planner 14v; 4605473817 driving kit 13v; 4628826004 hospice recert 10v; 4634286984 hospice med rec 6v. Another process's coloring book 4643079751 has 981v. 7-day check: 12-17 Medicare cost tracker 0v, 12-18 winter posts 0v - do not repeat those keywords.",
+   "sales_24h": "NO - latest Etsy receipt 4291730028 was 2026-12-22 18:18 UTC (~38h before this run); Gumroad /v2/sales empty. No message sent.",
+   "keywords_checked": {
+    "tax preparer due diligence": "45 results, qualified (chosen)",
+    "eitc due diligence checklist": "4 results, max 112v",
+    "form 8867 checklist": "9, max 112v",
+    "bookkeeper social media posts": "279, many 500-4500v (qualifies; future sibling)",
+    "tax preparer captions": "10, ours already in that title",
+    "funeral expense tracker": "43, only 340v/657v (one ours)",
+    "bookkeeping client onboarding": "735 (flooded)",
+    "tax client intake form": "212, 2-2.6k-view comps but crowded",
+    "bookkeeping engagement letter": "81, max 148v",
+    "noncash charitable donation tracker": "23, all <13v",
+    "claiming parent as dependent": "3, all <6v",
+    "tax preparer office forms": "172 crowded",
+    "wisp template tax preparer": "39, max 277v but ~30 new copies at $25-90",
+    "tax return review checklist": "7, max 98v"
+   }
+  },
+  "rewrites": [
+   {
+    "listing_id": 4604768298,
+    "keyword": "monthly budget spreadsheet 2027",
+    "total_results": 10775,
+    "note": "Budget niche flooded (10,775 results; 'budget vs actual spreadsheet' 2,652). Viewed comps use 'Monthly Budget Spreadsheet 2027' first (726v, 98v, 73v). Old title started with '2027 Monthly Budget Spreadsheet for Excel & Google Sheets'.",
+    "old_title": "2027 Monthly Budget Spreadsheet for Excel & Google Sheets, Zero Based Budget Planner, Budget vs Actual Tracker + Printables",
+    "new_title": "Monthly Budget Spreadsheet 2027, Simple Budget Template, Excel Google Sheets, Budget vs Actual Tracker, Bill Tracker, Zero Based Budget",
+    "new_tags": "monthly budget 2027,budget spreadsheet,simple budget,budget template,zero based budget,budget vs actual,bill tracker,household budget,expense tracker,budget planner 2027,excel budget,google sheets budget,new year budget",
+    "views_before": 0
+   }
+  ],
+  "failures": [
+   "Make toolbox tools (s99022xx names) not exposed this session; ran the same scenarios via scenario_run by id - worked. First title update rejected for >140 chars, shortened."
+  ]
  }
 ]
