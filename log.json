@@ -3987,5 +3987,74 @@
   "failures": [
    "Make toolbox tools (s99022xx names) not exposed this session; ran the same scenarios via scenario_run by id - worked. First title update rejected for >140 chars, shortened."
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "listing_id": 4648255957,
+  "title": "Tax Season Email Templates, Tax Preparer Email Templates, Tax Client Emails and Text Messages, Tax Office Client Communication, Excel",
+  "price": 12.99,
+  "niche": "tax-season window: tax preparer practice tools (sibling of 12-22 posts / 12-23 engagement letters / 12-24 due diligence; 78 client emails in 10 stages + 40 texts, DOCX + PDF Letter/A4 + TXT + CSV, Send Planner xlsx BLANK+SAMPLE with Settings, Email Builder (SUBSTITUTE merge fields), Send Calendar, Client Tracker NEXT EMAIL/OVERDUE logic, Dashboard)",
+  "keyword": "tax season email templates",
+  "total_results": 33,
+  "best_competitor_views": 596,
+  "taxonomy_id": 1874,
+  "competitors_note": "tax season email templates (33): 1658625492 20 emails PDF 596v/19fav $5.99 (shop 43257039); 1852798189 25 Canva emails MRR 357v/20fav $19.99 (56003321); 4366463243 early marketing emails 51v $5.95 (61805948); 4601131713 35 emails Word 25v $7.98. tax client email templates (57): 4371024949 referral ebook 129v $19.99 (56003321); 4532391373 67 email+letter PDF 53v $6.50 (66553324); 1813187183 year-end client emails 96v $41.24 (51474859). Median of viewed comps ~$13 -> $12.99. Gaps filled: texts, merge-field builder, per-client next-email tracker, send calendar, CSV/TXT.",
+  "verified": "irs.gov 2026-12-25: WMR 24h after e-file acceptance, updates once a day; e-file+direct deposit refunds typically <21 days; extension = more time to file not pay, up to 6 months (Topic 304); IRS normally contacts by mail first, social DM never IRS; IP PIN 6 digits, anyone with SSN/ITIN who can verify identity, new each year. ftc.gov CAN-SPAM: opt-out honored within 10 business days, postal address, transactional exception.",
+  "gumroad_url": "https://korichii.gumroad.com/l/zbcvbe"
+ },
+ {
+  "date": "2026-12-25",
+  "platform": "gumroad",
+  "id": "z_RIAde4Fuqv1YtH-h6C_g==",
+  "short_url": "https://korichii.gumroad.com/l/zbcvbe",
+  "price": 14.99,
+  "title_hint": "Tax Season Email Templates - 78 Client Emails, 40 Texts and Send Planner for Tax Preparers"
+ },
+ {
+  "date": "2026-12-25",
+  "feedback": {
+   "yesterday_listing": 4647643327,
+   "yesterday_views": 0,
+   "yesterday_favs": 0,
+   "newest_5": {
+    "4647643327": "0v/0f",
+    "4646878354": "1v/0f",
+    "4646082957": "0v/0f",
+    "4645308670": "0v/0f",
+    "4643973076": "1v/0f"
+   },
+   "traction": "4614670613 Medigap calculator 153v; 4641567478 life agent planner 15v; 4605473817 driving kit 13v. 7-day check: 12-18 winter posts / 12-19 Valentine kit ~0-1v - do not repeat.",
+   "sales_24h": "NO - latest Etsy receipt 4291730028 (2026-12-22 18:18 UTC); Gumroad /v2/sales empty. No message sent.",
+   "keywords_checked": {
+    "tax season email templates": "33 results, qualified (chosen)",
+    "tax client email templates": "57, 357/129/96/53v (qualifies, same product)",
+    "bookkeeper social media posts": "279, many 500-4500v (qualifies; next sibling)",
+    "tax preparer client tracker": "130, flooded by new 0-view copies (only 506v/234v older)",
+    "tax preparer price list": "8, only one viewed comp 197v",
+    "tax preparer business plan": "44, viewed comps are unrelated ebooks",
+    "tax preparer referral card": "12, business-card comps 1350/1148/294v but $2-5 Canva",
+    "tax preparer welcome packet": "10, max 29v",
+    "rental property tax organizer": "549, flooded",
+    "tax preparer door hanger": "46, 2224/719/695/569v Canva print (possible print-marketing sibling)",
+    "tax client letter template": "154, crowded",
+    "w9 request letter": "17, max 14v",
+    "tax preparer text messages": "0 results"
+   }
+  },
+  "rewrites": [
+   {
+    "listing_id": 4603353046,
+    "keyword": "subscription tracker spreadsheet",
+    "total_results": 6573,
+    "note": "Flooded by same-day copies (almost all 0v). Viewed comps: 'Subscription Tracker Spreadsheet Monthly Subscription Payment Recurring Bill Tracker...' 3808v/114fav, 'Subscription Tracker Spreadsheet | Google Sheets & Excel | Cancel Subscriptions | Free Trial Reminder | Monthly Bills Tracker 2027' 544v.",
+    "old_title": "2027 Subscription Tracker Spreadsheet for Excel & Google Sheets, Subscription Audit and Cancel Planner, Renewal Calendar + Printables",
+    "new_title": "Subscription Tracker Spreadsheet 2027, Recurring Bill Tracker, Cancel Subscriptions, Free Trial Reminder, Renewal Calendar, Google Sheets",
+    "new_tags": "subscription tracker,recurring bills,cancel subscription,free trial tracker,renewal calendar,bill tracker 2027,subscription audit,monthly bills,recurring expenses,money saving,budget spreadsheet,frugal living,google sheets budget",
+    "views_before": 1
+   }
+  ],
+  "failures": [
+   "Make toolbox tools (s99022xx names) not exposed again; ran scenarios by id with scenario_run - all worked. Gemini not used."
+  ]
  }
 ]
