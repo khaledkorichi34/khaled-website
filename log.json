@@ -4056,5 +4056,76 @@
   "failures": [
    "Make toolbox tools (s99022xx names) not exposed again; ran scenarios by id with scenario_run - all worked. Gemini not used."
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "listing_id": 4648780298,
+  "title": "Home Care Social Media Posts, Home Care Instagram Templates, Senior Care Agency Marketing, Caregiver Recruiting Posts, Captions",
+  "price": 14.99,
+  "niche": "home care / senior care agency marketing kit (60 written posts in 6 themes incl. 10 caregiver recruiting + 15 stories + FB cover PNG/PPTX, caption library + 10 reply scripts + phone script DOCX, 4-page fillable family checklist 'Is It Time for Help at Home?' Letter+A4, Posting & Leads Planner xlsx BLANK+SAMPLE with inquiries + applicants + dashboard)",
+  "keyword": "home care social media posts",
+  "total_results": 259,
+  "best_competitor_views": 1987,
+  "taxonomy_id": 12486,
+  "gumroad_url": "https://korichii.gumroad.com/l/wvrgtx",
+  "images": 9,
+  "file": "Home_Care_Social_Media_Kit.zip (7.1 MB)"
+ },
+ {
+  "date": "2026-12-26",
+  "platform": "gumroad",
+  "id": "KAWubTnJ8pBgox_h5EZyyg==",
+  "short_url": "https://korichii.gumroad.com/l/wvrgtx",
+  "price": 16.99,
+  "title_hint": "Home Care Social Media Kit - 60 Posts, Stories, Captions, Family Checklist and Planner"
+ },
+ {
+  "date": "2026-12-26",
+  "feedback": {
+   "yesterday_listing": 4648255957,
+   "yesterday_views": 0,
+   "yesterday_favs": 0,
+   "newest_5": {
+    "4648255957": "0v/0f",
+    "4647643327": "0v/0f",
+    "4646878354": "1v/0f",
+    "4646082957": "0v/0f",
+    "4645308670": "0v/0f"
+   },
+   "traction": "4614670613 Medigap calculator 157v; 4641567478 life agent planner 15v; 4605473817 driving kit 13v. Tax-pro line (12-22..12-25) 0-1 views so far; 12-19 Valentine kit / 12-21 final expense posts 0v after 5-7 days - do not repeat those keywords.",
+   "sales_24h": "NO - latest Etsy receipt 4291730028 (2026-12-22 18:18 UTC); Gumroad /v2/sales empty. No message sent.",
+   "keywords_checked": {
+    "home care social media posts": "259 results; comps 1987v $25, 1118v $5, 1108v $16, 865v $9.98, 422v $13.33, 263v $24, 110v $30 (all Canva-link only) - qualified (chosen), median ~$14.67",
+    "home care instagram templates": "389, same comps (4524v/1982v/1716v)",
+    "senior care marketing": "362, flyers/brochures 4431v/10394v/3476v (print sibling)",
+    "home care agency forms": "1114, crowded but 13606v/3499v/1602v comps $26-81 (possible sibling, crowded with new copies)",
+    "bookkeeper social media posts": "280, many 500-4500v comps (qualifies; tax-pro sibling)",
+    "conservatorship accounting": "19, ours already ranks (guardianship), comps 94v/75v",
+    "medicaid application checklist": "22, max 37v - fails",
+    "va aid and attendance": "23, max 20v - fails",
+    "irmaa calculator": "55, ours already there (4613884452, 4643357665)",
+    "bookkeeper client onboarding": "349, flooded with new copies",
+    "funeral expense tracker": "42, 657v/340v but $7-8, ours nearby",
+    "notary social media posts": "451, crowded (3529v/2962v), cheap",
+    "medical bill tracker": "1375, flooded",
+    "retirement budget spreadsheet": "1022, flooded",
+    "executor spreadsheet estate": "961, flooded"
+   }
+  },
+  "rewrites": [
+   {
+    "listing_id": 4587038937,
+    "keyword": "medical binder printable",
+    "total_results": 11923,
+    "note": "Same-niche (caregiver/health) oldest <5v listing not rewritten in 30 days (last 11-23). Viewed comps: 'Medical Binder Printable, Health Planner, Medication Tracker...' 23581v, 'Medical Binder Printable | Medication Tracker Health Organizer' 2675v, 'Medical Binder Printable, Family Health Tracker... Vaccine Record' 2045v, 'Medical Binder Printable, Health Records Organizer' 1687v.",
+    "old_title": "Personal Health Record Printable, Medical Binder Printable, Medication List, Blood Pressure Log, Blood Sugar Log, Doctor Visit Log PDF",
+    "new_title": "Medical Binder Printable, Health Planner, Medication Tracker, Blood Pressure Log, Blood Sugar Log, Health Records Organizer, Vaccine Record",
+    "new_tags": "medical binder,health planner,medication tracker,blood pressure log,blood sugar log,health records,vaccine record,doctor visit notes,medical history,lab results log,symptom tracker,caregiver binder,health organizer",
+    "views_before": 3
+   }
+  ],
+  "failures": [
+   "Make toolbox tools (s99022xx names) not exposed again; ran scenarios by id with scenario_run - all worked. Gemini not used. Make text-from-file references work only for files inside /home/claude/khaled-website (not /tmp, not /home/claude) and not for the Gumroad 'body' input."
+  ]
  }
 ]
