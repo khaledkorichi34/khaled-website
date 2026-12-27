@@ -4127,5 +4127,78 @@
   "failures": [
    "Make toolbox tools (s99022xx names) not exposed again; ran scenarios by id with scenario_run - all worked. Gemini not used. Make text-from-file references work only for files inside /home/claude/khaled-website (not /tmp, not /home/claude) and not for the Gumroad 'body' input."
   ]
+ },
+ {
+  "date": "2026-12-27",
+  "listing_id": 4649406171,
+  "title": "Caregiver Competency Checklist, Caregiver Orientation Checklist, Home Care Training Forms, Caregiver Skills Checklist, Agency Tracker",
+  "price": 10.99,
+  "niche": "home care agency staff training (sibling of 12-26 home care posts kit): 17-page fillable PDF Letter+A4 (orientation checklist 40 topics, 24-skill competency checklist with critical steps, sign-off, 20-question knowledge check + key, field observation, remediation, in-service record + sign-in, personnel file checklist, certificate, filled SAMPLE page), editable DOCX, Training & Competency Tracker xlsx BLANK+SAMPLE (status per caregiver, re-eval due, skills matrix, credentials expiry, in-service hours, observations, remediation, dashboard)",
+  "keyword": "caregiver competency checklist",
+  "total_results": 31,
+  "best_competitor_views": 2785,
+  "taxonomy_id": 1874,
+  "gumroad_url": "https://korichii.gumroad.com/l/lwmcqe",
+  "images": 9,
+  "file": "Caregiver_Competency_Checklist_Kit.zip (325 KB)"
+ },
+ {
+  "date": "2026-12-27",
+  "platform": "gumroad",
+  "id": "ff9Imcd2OAKO8Udh52XMJQ==",
+  "short_url": "https://korichii.gumroad.com/l/lwmcqe",
+  "price": 12.99,
+  "title_hint": "Caregiver Competency Checklist & Orientation Kit - 24 Skills, Knowledge Test and Tracker"
+ },
+ {
+  "date": "2026-12-27",
+  "feedback": {
+   "yesterday_listing": 4648780298,
+   "yesterday_views": 0,
+   "yesterday_favs": 0,
+   "newest_5": {
+    "4648780298": "0v/0f",
+    "4648255957": "1v/0f",
+    "4647643327": "0v/0f",
+    "4646878354": "1v/0f",
+    "4646082957": "0v/0f"
+   },
+   "traction": "4614670613 Medigap calculator 159v; 4641567478 life agent planner 15v. Tax-pro line 12-22..12-25 still 0-1 views; 12-22 tax preparer posts 0v after 5 days. Social-media post kits (winter, Valentine, final expense, tax, home care) all 0v - avoid more post kits; agency forms with real viewed comps are the next test.",
+   "sales_24h": "NO - latest Etsy receipt 4291730028 (2026-12-22 18:18 UTC); Gumroad /v2/sales empty. No message sent.",
+   "keywords_checked": {
+    "caregiver competency checklist": "31 results; comps 2785v/126fav $1.95 (23359255), 446v/15fav $11 (23359255), 254v/14fav $7.99 (62275924), 198v $67 (37206490), 169v/14fav $16.99 + 118v/7fav $27.99 (57617976), 100v $8.95 - qualified (chosen), median of viewed $11 -> $10.99",
+    "caregiver orientation checklist": "35, 3418v/143fav $9.95, 652v $7.53, 365v $7.95, 147v, 127v $67 - qualifies, covered by the same product",
+    "home care emergency preparedness plan": "73, 2378v $29.95 + 602v (23359255), 142v $25 (64780384) - qualifies, next sibling candidate ($14.99)",
+    "tax preparer price list": "8, only one viewed comp (197v) - fails",
+    "tax preparer door hanger": "46, 2227/720/695/573v but Canva $3.50-10 single designs, many copies",
+    "bookkeeper social media posts": "278, 500-4500v comps - post kits are not converting for us",
+    "medicare appeal letter": "25, ours already there; max 228v (other niche) - fails",
+    "long term care insurance claim": "20, ours there, max 22v - fails",
+    "aging parent financial checklist": "35, mostly <115v, one 4261v emergency binder - fails",
+    "retirement income planner spreadsheet": "475, flooded with new 0-view copies",
+    "home care client intake form": "541, crowded (9470v leader)",
+    "home care rate calculator": "39, all <63v - fails",
+    "home care business plan": "449, crowded",
+    "caregiver tax deductions": "15, all <46v - fails",
+    "home care agency bookkeeping": "64, mostly <30v, 664v/852v leaders from 23359255",
+    "insurance agent tax deductions": "2, ours - no demand",
+    "home care care plan template": "2642, flooded"
+   }
+  },
+  "rewrites": [
+   {
+    "listing_id": 4606213660,
+    "keyword": "family meeting aging parent",
+    "total_results": 145,
+    "note": "Oldest same-niche (caregiving) <5v listing not rewritten in 30 days (4600359551 8v, 4603329975 6v, 4605492914 10v skipped). Viewed comps: 'Sibling Caregiver Workbook, Aging Parent Care Planner, Family Meeting Guide' 91v, 'Family Caregiver Meeting Planner | Care Plan Template for Aging Parents and Sibling Roles' 58v/97v, 'Sibling Caregiver Planner | Aging Parent Family Meeting & Care Coordination Kit' 32v.",
+    "old_title": "Family Care Meeting Kit Printable, Sibling Caregiving Meeting Agenda, Aging Parent Care Plan, Who Does What & Decisions Log",
+    "new_title": "Family Meeting Agenda for Aging Parents, Sibling Caregiver Planner, Family Care Plan Template, Who Does What and Decisions Log, Printable",
+    "new_tags": "family meeting,sibling caregiver,aging parent plan,family care plan,care plan template,meeting agenda,caregiver planner,elder care planner,sibling care plan,care team roles,decisions log,caregiver workbook,parent care talk",
+    "views_before": 2
+   }
+  ],
+  "failures": [
+   "Make toolbox tools (s99022xx names) not exposed again; ran scenarios by id with scenario_run - all worked. Gemini not used. No failures, no reconnection needed."
+  ]
  }
 ]
