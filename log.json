@@ -4200,5 +4200,65 @@
   "failures": [
    "Make toolbox tools (s99022xx names) not exposed again; ran scenarios by id with scenario_run - all worked. Gemini not used. No failures, no reconnection needed."
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "listing_id": 4650106195,
+  "title": "Home Care Emergency Preparedness Plan, Home Care Agency Emergency Plan Template, Disaster Plan, Client Emergency Plan, Call Tree, Word Excel",
+  "price": 14.99,
+  "niche": "home care agency compliance (sibling of 12-27 competency kit): editable 12-page all-hazards plan DOCX (roles, hazard assessment, client priority system, communication plan, 14 hazard procedures Before/During/After, continuity, recovery, training, exercises, review), 17-page fillable PDF Letter+A4 (Plan at a Glance, hazard assessment, priority worksheet, large-print client plan x2, roster, call-down tree, staff availability, event check-in log, supplies, drill report, after-action review, training sign-in, plan review, SAMPLE client plan), Emergency Tracker xlsx BLANK+SAMPLE (auto Priority 1-2-3 from 6 risk points, plan status, Event Check-In with NO CONTACT - ESCALATE after N hours, staff training, exercises, supplies, hazards, dashboard)",
+  "keyword": "home care emergency preparedness plan",
+  "total_results": 72,
+  "best_competitor_views": 2380,
+  "taxonomy_id": 1874,
+  "gumroad_url": "https://korichii.gumroad.com/l/fnncvr",
+  "images": 9,
+  "file": "Home_Care_Emergency_Preparedness_Kit.zip (462 KB)"
+ },
+ {
+  "date": "2026-12-28",
+  "platform": "gumroad",
+  "id": "XnXtmhp1JVzMTYneV4bUUg==",
+  "short_url": "https://korichii.gumroad.com/l/fnncvr",
+  "price": 16.99,
+  "title_hint": "Home Care Emergency Preparedness Plan Kit - Editable Plan, 17 Fillable Forms and Tracker"
+ },
+ {
+  "date": "2026-12-28",
+  "feedback": {
+   "yesterday_listing": 4649406171,
+   "yesterday_views": 0,
+   "yesterday_favs": 0,
+   "newest_5": {
+    "4649406171": "0v/0f",
+    "4648780298": "0v/0f",
+    "4648255957": "1v/0f",
+    "4647643327": "0v/0f",
+    "4646878354": "1v/0f"
+   },
+   "traction": "4614670613 Medigap calculator 159v (flat); 4641567478 life agent planner 15v. 7-day check: 12-21 final expense posts / 12-22 tax preparer posts still 0v - do not repeat post kits.",
+   "sales_24h": "NO - latest Etsy receipt 4291730028 (2026-12-22 18:18 UTC); Gumroad /v2/sales empty. No message sent.",
+   "keywords_checked": {
+    "home care emergency preparedness plan": "72 results; comps 2380v/83fav $29.95 + 602v/26fav $29.95 (23359255), 142v/8fav $25 (64780384), 263v/11fav $13.99 policies (33494234); ~15 new copies 0-5v - qualified (chosen), median of viewed ~$27 -> cap $14.99",
+    "home health emergency preparedness": "50, same agency comps (2380/602/142v) - covered by the same product",
+    "home care disaster plan": "32, only 263v policies comp, new copies 0-23v - weak",
+    "home care supervisory visit": "18, all viewed comps (2307/1857/847/350v) from one shop 23359255 - fails (needs 2 shops)",
+    "home care incident report": "322, qualifies (268v 62011370, 1788v 31602986, 526/3394v 23359255, 2385v 18783525, 247v 57617976) - future sibling",
+    "personal care agreement": "202, ours already there (4645914369) - skip",
+    "executor spreadsheet": "1024, flooded with daily new copies 0-30v - fails",
+    "funeral expense tracker": "43, only one funeral comp with views (340v) - fails"
+   }
+  },
+  "rewrites": [
+   {
+    "listing_id": 4606194943,
+    "keyword": "savings goal tracker spreadsheet",
+    "total_results": 15874,
+    "note": "Oldest unrewritten money/new-year listing with <5 views (0v). Grocery budget 4604030639 has 5v, caregiver burnout 4606849409 0v (next candidate). Viewed comps: '52 Week Savings Challenge Tracker | Savings Goal Tracker Spreadsheet | Money Planner for Google Sheets' 2056v/114fav, 'Savings Goals Tracker Spreadsheet, Sinking Funds Planner, Savings Challenge Progress Chart' 53v.",
+    "old_title": "2027 Savings Goals Tracker Spreadsheet for Excel & Google Sheets, 52 Week Savings Challenge, Savings Progress Dashboard",
+    "new_title": "Savings Goal Tracker Spreadsheet 2027, 52 Week Savings Challenge, Sinking Funds Planner, Emergency Fund Tracker, Excel Google Sheets",
+    "new_tags": "savings goal tracker,savings tracker,52 week challenge,sinking funds,emergency fund,savings challenge,money planner,savings spreadsheet,2027 savings,savings planner,money goals 2027,budget template,google sheets budget"
+   }
+  ]
  }
 ]
