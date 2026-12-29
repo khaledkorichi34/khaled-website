@@ -4260,5 +4260,74 @@
     "new_tags": "savings goal tracker,savings tracker,52 week challenge,sinking funds,emergency fund,savings challenge,money planner,savings spreadsheet,2027 savings,savings planner,money goals 2027,budget template,google sheets budget"
    }
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "listing_id": 4650883807,
+  "title": "Written Information Security Plan for Tax Preparers, WISP Template 2027, Data Security Plan, Incident Response Plan, Word Excel",
+  "price": 14.99,
+  "keyword": "written information security plan",
+  "total_results": 19,
+  "best_competitor_views": 288,
+  "niche": "tax-season tax-pro compliance (sibling of engagement letter / due diligence kits): 12-page editable Word WISP with Incident Response Plan + 4 appendices (BLANK yellow [BRACKETS]), filled SAMPLE WISP PDF (fictional 4-person office), Security Program Tracker xlsx BLANK+SAMPLE (13 tabs: Dashboard, Settings, Risk Register 14 risks with score/rating, Assets & Data FIX flags, People & Access REMOVE ACCESS NOW / NOT TRAINED, Vendors, Testing Log with MAXIFS due dates, Incidents with FTC 500/30-day deadline, Disposal Log 2-year rule, Change Log, Annual Review, Calendar), 15 fillable forms Letter+A4, START HERE; taxonomy 1874; 9 images",
+  "gumroad_url": "https://korichii.gumroad.com/l/kkpfbu"
+ },
+ {
+  "date": "2026-12-29",
+  "platform": "gumroad",
+  "id": "Bi89zrZSRfRcYKQS9iOGQA==",
+  "short_url": "https://korichii.gumroad.com/l/kkpfbu",
+  "price": 16.99,
+  "title_hint": "WISP Template for Tax Preparers - Editable Word Plan, Filled Sample, Tracker and 15 Forms"
+ },
+ {
+  "date": "2026-12-29",
+  "feedback": {
+   "yesterday_listing": 4650106195,
+   "yesterday_views": 1,
+   "yesterday_favs": 0,
+   "newest_5": {
+    "4650106195": "1v/0f",
+    "4649406171": "1v/0f",
+    "4648780298": "1v/0f",
+    "4648255957": "1v/0f",
+    "4647643327": "0v/0f"
+   },
+   "traction": "4614670613 Medigap calculator 159v (flat). SALE 12-28: Medicaid Planning Spreadsheet 4611072459 ($6.99 list, buyer paid $2.80 with a shop coupon $4.19) at 19 views - aging-parent money/benefits paperwork keeps converting at low views (Medicaid, senior benefits, driving kit). Note: another process re-titled the home-care/tax-pro listings on 12-28 (shorter titles, rewritten descriptions).",
+   "sales_24h": "YES - Etsy receipt 4296152833 (2026-12-28, Medicaid Planning Spreadsheet, buyer Adrian). Gumroad /v2/sales empty. Arabic message with thank-you text sent via SendUserMessage + push notification.",
+   "keywords_checked": {
+    "written information security plan": "19 results; comps 288v/10fav $49.99 (51474859), 64v/3fav EUR17 (52890825), 60v $79 (60951242); median of viewed ~$49.99 -> cap $14.99 - qualified (chosen, fewest results)",
+    "wisp template": "96 results; also 73v $39 (68615071), 442v/11fav, 1335v/38fav (52890825 bundles), 186v, 156v - many new copies 2-33v",
+    "medicaid application checklist": "23, ours ranks #1 (19v, sold); others max 38v - fails",
+    "aid and attendance checklist": "9, max 15v - fails",
+    "long term care insurance claim": "20, max 22v - fails",
+    "elderly parent bill tracker": "80, max 41v - fails",
+    "nursing home cost comparison": "35, 410/109/88v but ours already there (4608073206)",
+    "tax preparer price list": "8, one comp 200v/11fav (51474859 fee schedule Excel $14.99) - fails (needs 2 shops); 'tax preparation fee schedule' 3 results 200v + 730v (different product) - possible future sibling",
+    "tax preparer intake form": "165, crowded (2682/2169/946/899v old shops)",
+    "medicare appeal letter": "25, ours #1; only 229v PA toolkit",
+    "1099 contractor tracker": "1678 flooded",
+    "tax client tracker spreadsheet": "1717 flooded",
+    "charitable donation tracker": "221, max 79v recent",
+    "tax preparer business plan": "46, mixed",
+    "turning 65 medicare checklist": "91, max 116v, ours present",
+    "medical expense tracker for taxes": "301, ours present",
+    "home care incident report": "324, qualifies (1788/2385/3394/526/268v) - next sibling for the home-care agency line"
+   }
+  },
+  "rewrites": [
+   {
+    "listing_id": 4609585404,
+    "keyword": "shared expense tracker",
+    "total_results": 3635,
+    "note": "Oldest unrewritten new-year money listing with <5 views (2v). Viewed comps: 'Shared Expense Tracker Spreadsheet for Couples & Roommates | Bill Splitter' 716v/11fav, 'Shared Expense Tracker, Group Bill Splitter Spreadsheet, Group Expense Tracker, Roommate Bills, Trip Cost Splitter' 583v, 'Couples Budget Spreadsheet ... Split Bills by Income' 134v/123v. Next candidates: LTC claim tracker 4611090704 (2v), HSA tracker 4611072791 (0v, last rewritten 11-19).",
+    "old_title": "2027 Shared Expense Tracker Spreadsheet for Excel & Google Sheets, Couples Budget Split Bills Calculator, Roommate Expense Tracker",
+    "new_title": "Shared Expense Tracker Spreadsheet, Couples Budget Bill Splitter, Roommate Expenses, Who Owes Who, Split Bills 50/50, Google Sheets Excel",
+    "new_tags": "shared expenses,bill splitter,couples budget,roommate bills,who owes who,split bills,expense splitter,joint finances,couple finances,sibling cost split,settle up tracker,group expenses,shared bills"
+   }
+  ],
+  "failures": [
+   "Make toolbox tools s99022xx / s10098552 not loadable via ToolSearch - used scenario_run with the same ids (worked)"
+  ]
  }
 ]
