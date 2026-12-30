@@ -4329,5 +4329,74 @@
   "failures": [
    "Make toolbox tools s99022xx / s10098552 not loadable via ToolSearch - used scenario_run with the same ids (worked)"
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "listing_id": 4651686941,
+  "title": "Tax Preparer Office Manual 2027, Tax Office Policies and Procedures, Editable SOP Templates, Tax Office Handbook, Word Excel Forms",
+  "price": 14.99,
+  "keyword": "tax preparer office manual",
+  "total_results": 12,
+  "best_competitor_views": 229,
+  "niche": "tax-season tax-pro operations (sibling of WISP / due diligence / engagement letter kits): 15-page editable Word office manual with 24 SOPs (A intake, B prep & review, C after filing, D security & admin, E client service) + roles + 2027 season calendar + version history + staff acknowledgment; filled SAMPLE manual PDF; Office Operations Tracker xlsx BLANK+SAMPLE (SOP register review due, Staff & Credentials RENEW PTIN/SIGN ACK/TRAIN/REMOVE ACCESS NOW, Quality Review Log error rate, E-File Rejections 24h notice + 5-day resubmit window, Complaints, Dashboard); 13 fillable forms Letter+A4",
+  "taxonomy_id": 1874,
+  "images": 10,
+  "files": "1 ZIP (7 files)",
+  "gumroad_url": "https://korichii.gumroad.com/l/eryajj"
+ },
+ {
+  "date": "2026-12-30",
+  "platform": "gumroad",
+  "id": "vbV6rBeS_QpQYLFc9eHYag==",
+  "short_url": "https://korichii.gumroad.com/l/eryajj",
+  "price": 16.99,
+  "title_hint": "Tax Preparer Office Manual 2027 - Editable Policies and Procedures, 24 SOPs, Tracker and 13 Forms"
+ },
+ {
+  "date": "2026-12-30",
+  "feedback": {
+   "yesterday_listing": 4650883807,
+   "yesterday_views": 1,
+   "yesterday_favs": 0,
+   "newest_5": {
+    "4650883807": "1v/0f",
+    "4650106195": "1v/0f",
+    "4649406171": "1v/0f",
+    "4648780298": "1v/0f",
+    "4648255957": "2v/0f"
+   },
+   "traction": "4614670613 Medigap calculator 160v; 4611072459 Medicaid planning 19v (sold 12-28); 4641567478 life agent planner 18v; 4605473817 driving kit 15v. 7-day check: 12-23 tax preparer engagement letter 4646878354 still 1v - do not repeat that keyword. Another process also publishes listings (e.g. ICU nurse report sheets 4650682462 on 12-29).",
+   "sales_24h": "NO - latest Etsy receipt 4296152833 (2026-12-28 ~20:58 UTC, already reported on 12-29); Gumroad /v2/sales empty. No message sent.",
+   "keywords_checked": {
+    "tax preparer office manual": "12 results; comps 229v/19fav $15 (51660905 handbook PDF), 116v/4fav $15.99 (38889155 Word SOP), 69v/4fav $30 (36813993 compliance handbook), 63v/7fav $34.53 (58247977 ops manual Word), 51v/3fav $25.99 (66553324), 46v/5fav $64 - qualified (chosen; median ~$28 -> cap $14.99)",
+    "tax return review checklist": "9 results; 105v (60066837), 69v (36813993) - qualifies, folded into the manual as the Second-Review Checklist",
+    "tax preparation fee schedule": "3 results; 201v/11fav (51474859) + 730v (Etsy 1099K planner, different product) - fails (one relevant shop)",
+    "medicare savings program application": "2 results, max 43v - fails",
+    "medicaid renewal checklist": "10, max 20v - fails",
+    "estate inventory spreadsheet": "675 flooded",
+    "medical bill tracker spreadsheet": "638 flooded, max 61v",
+    "home care incident report": "323; 1789/2385/3394/526/268v - qualifies but off-calendar (home-care line)",
+    "bookkeeping client intake form": "1572 flooded",
+    "year end bookkeeping checklist": "476, max 52v",
+    "w9 tracker": "526 flooded with new 1099 trackers, max 118v",
+    "dependent parent tax checklist": "4, all 0-2v - fails",
+    "tax preparer office forms": "195, crowded (1581/2174/2688v old shops)"
+   }
+  },
+  "rewrites": [
+   {
+    "listing_id": 4611090704,
+    "keyword": "long term care insurance claim tracker",
+    "total_results": 103,
+    "note": "Oldest unrewritten same-niche (senior insurance paperwork) listing with <5 views (2v). 'long term care insurance' results are mostly German Pflegegrad listings; English LTC claim comps 0-22v, so kept the phrases comps use (claim tracker, claim organizer, elimination period, benefit payment, care hours). Next candidate: HSA receipt tracker 4611072791 (0v, last rewritten 11-19).",
+    "old_title": "Long Term Care Insurance Claim Tracker, LTC Claim Organizer, Elimination Period Counter, Care Hours & Benefit Log, Excel Google Sheets",
+    "new_title": "Long Term Care Insurance Claim Tracker Spreadsheet, LTC Claim Organizer, Elimination Period Countdown, Care Hours Log, Excel Google Sheets",
+    "new_tags": "ltc claim tracker,long term care claim,ltc insurance,elimination period,claim organizer,care hours log,benefit payment log,aging parent care,caregiver organizer,insurance claim log,nursing home claim,home care claim,elder care finance"
+   }
+  ],
+  "failures": [
+   "Make toolbox tools s99022xx / s10098552 not exposed as named tools - used Make scenario_run with the same ids (worked)",
+   "WebFetch of irs.gov p509.pdf first needed a WebSearch result link (fetched after search)"
+  ]
  }
 ]
