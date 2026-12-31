@@ -4398,5 +4398,71 @@
    "Make toolbox tools s99022xx / s10098552 not exposed as named tools - used Make scenario_run with the same ids (worked)",
    "WebFetch of irs.gov p509.pdf first needed a WebSearch result link (fetched after search)"
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "listing_id": 4652453001,
+  "title": "Penalty Abatement Letter Template, IRS Penalty Relief Kit, First Time Abate, Reasonable Cause Letter, Form 843, Excel Tracker",
+  "price": 14.99,
+  "keyword": "penalty abatement letter",
+  "total_results": 9,
+  "best_competitor_views": 9110,
+  "gumroad_url": "https://korichii.gumroad.com/l/pxwsdm",
+  "niche": "tax-season taxpayer/tax-pro IRS notice paperwork (sibling of the tax-pro line that sold on 12-31): Penalty Relief Tracker xlsx BLANK+SAMPLE (Notices with flags, Penalties with automatic path AEP / First Time Abate / reasonable cause + kit letter, Estimate FTF/FTP check, Timeline, Documents, Calls, Dashboard), 6 editable Word letters (A FTA, B AEP review, C reasonable cause + 5 clauses, D follow-up, E Appeals review, F Form 843 cover) + phone script, filled SAMPLE letters PDF, 13-page fillable worksheets Letter+A4; taxonomy 1874; 9 images"
+ },
+ {
+  "date": "2026-12-31",
+  "platform": "gumroad",
+  "id": "nR6bV5-B1to9MtFh52C6GA==",
+  "short_url": "https://korichii.gumroad.com/l/pxwsdm",
+  "price": 16.99,
+  "title_hint": "IRS Penalty Abatement Letter Kit - First Time Abate and Reasonable Cause Letters, Tracker and 13 Worksheets"
+ },
+ {
+  "date": "2026-12-31",
+  "feedback": {
+   "yesterday_listing": 4651686941,
+   "yesterday_views": 0,
+   "yesterday_favs": 0,
+   "newest_5": {
+    "4651686941": "0v/0f",
+    "4650883807": "3v/0f",
+    "4650106195": "1v/0f",
+    "4649406171": "1v/0f",
+    "4648780298": "1v/0f"
+   },
+   "traction": "4614670613 Medigap calculator 160v. SALE 12-31 03:52 UTC: Tax Preparer Due Diligence Kit 4647643327 ($10.99 list, buyer paid $4.40 with shop coupon) at 3 views - tax-pro compliance kits convert at low views; keep the tax-pro / IRS paperwork line. 7-day check: 12-24 due diligence 3v (sold); 12-23 engagement letter 4646878354 still 1v.",
+   "sales_24h": "YES - Etsy receipt 4298011720 (Jarden, Tax Preparer Due Diligence Kit). Gumroad /v2/sales empty. Arabic message + thank-you text sent to Khaled.",
+   "keywords_checked": {
+    "penalty abatement letter": "9 results; comps 9110v/6fav $3 + 2357v $3 (shop 17017872 single Word letters), 178v/6fav $52 (52617580 126-page guide), 70v $29 (64025889 fillable letter), 40v $12.99 (65014071 kit w/ CSV) - qualified (chosen; median of viewed comps $16.49 -> cap $14.99)",
+    "irs notice response letter": "24 results; 178v (52617580), 136v $12 (66010957 binder), 40v - qualifies, folded in (notice log + letters)",
+    "irs letter response kit": "18 results, same comps (178v/136v) - qualifies, folded in",
+    "irs audit organizer": "8 results, only one viewed comp (136v) - fails",
+    "first time penalty abatement": "2 results, max 40v - fails",
+    "reasonable cause letter": "2 results, max 40v - fails",
+    "irs payment plan worksheet": "6 results, only an old debt worksheet 294v - fails",
+    "tax client welcome packet": "17 results, max 31v - fails",
+    "tax preparer business plan": "84 results; many viewed comps but crowded with daily new tax-office PDFs (shop 32447822 posted 15 on 12-30) - skip",
+    "tax return tracker spreadsheet": "1287 flooded (UK self assessment)",
+    "tax preparer referral program": "10 results; comps are Canva flyers 100-1313v - qualifies but post/flyer kits got 0 views for us - skip"
+   },
+   "facts_verified": "irs.gov 2026-12-31: AEP (Tax Tip 2026-59, Jul 30 2026) - FTF/FTP/FTD not assessed on eligible original returns TY2025+ and 2026 quarterly+, clean 3-yr / 12-quarter history, no action needed, replaces FTA for returns due on/after Jan 1 2027; FTA still for earlier periods and eligible 2025/2026-quarterly returns not considered for AEP (page reviewed 16-Nov-2026); reasonable cause reasons + what is not enough (reviewed 21-Jun-2026); Topic 653: FTF 5%/month max 25%, minimum $525 for returns required to be filed in 2026 (>60 days late), FTP 0.5%/month max 25%, 1% after levy notice, 0.25% under IA; FTP page: FTF reduced by FTP in same month (4.5%+0.5%); Form 843 Rev 12-2024 lines 1-8; Appeals: generally 30 days from the letter, Form 12203 small case <= $25,000 (exam cases)."
+  },
+  "rewrites": [
+   {
+    "listing_id": 4611072791,
+    "keyword": "hsa receipt tracker",
+    "total_results": 181,
+    "note": "Oldest unrewritten-in-30-days same-niche (tax-season money paperwork) listing with <5 views (0v; last rewrite 11-19). Viewed comps (775v/366v/189v/144v/67v) use 'medical expense tracker', 'HSA FSA', 'reimbursement log', 'contribution limit'. Note: its description states 2027 HSA limits $4,500/$9,000/$1,000 written on 11-06 - not re-verified today. Next candidates: check tax-season listings with <5 views not rewritten since 12-01.",
+    "old_title": "HSA Receipt Tracker Spreadsheet, HSA FSA Tracker 2027, Shoebox Reimbursement Log, Use It or Lose It Countdown, Excel Google Sheets",
+    "new_title": "HSA Receipt Tracker Spreadsheet 2027, HSA FSA Medical Expense Tracker, Reimbursement Log, Contribution Limit, Excel Google Sheets",
+    "new_tags": "hsa receipt tracker,hsa fsa tracker,medical expense log,reimbursement log,medical expenses,shoebox receipts,fsa deadline,contribution limit,health savings,hsa spreadsheet,fsa spend down,receipt vault,2027 hsa planner"
+   }
+  ],
+  "failures": [
+   "Make toolbox tools s99022xx / s10098552 not exposed as named tools - used Make scenario_run with the same ids (worked)",
+   "add_repo tool not available; repo was already cloned with push access (push worked)",
+   "Letter C of the editable DOCX runs to 2 pages until the buyer deletes the unused clauses (by design)"
+  ]
  }
 ]
