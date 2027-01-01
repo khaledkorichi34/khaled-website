@@ -4464,5 +4464,69 @@
    "add_repo tool not available; repo was already cloned with push access (push worked)",
    "Letter C of the editable DOCX runs to 2 pages until the buyer deletes the unused clauses (by design)"
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "listing_id": 4653055717,
+  "title": "Tax Return Review Checklist, Tax Preparer Review Checklist, Second Reviewer Checklist, Quality Review Tracker, Tax Office Forms, Excel PDF",
+  "price": 10.99,
+  "keyword": "tax return review checklist",
+  "total_results": 11,
+  "best_competitor_views": 106,
+  "gumroad_url": "https://korichii.gumroad.com/l/zkvzi",
+  "niche": "tax-season tax-pro quality control (sibling of the Due Diligence kit that sold 12-31 and 01-01): 13-page fillable review PDF Letter+A4 (Routing Slip, Form 1040 checklist 35 checks in 7 sections, Sch C, Sch E/gains, Credits & Due Diligence, Prior-Year Comparison, Review Notes & Corrections, Pre-Transmit & E-File, Client Sign-Off, filled SAMPLE notes, Reviewer Daily Log), Review Tracker xlsx BLANK+SAMPLE (Review Log auto status WAITING REVIEW..FILED + REVIEW LATE/DUE SOON/PAST DUE, Corrections OPEN/FIXED-VERIFY/CLOSED with severity, PY Comparison EXPLAIN flags, Preparer Scorecard with top issue category, Dashboard 2 charts), editable DOCX checklists; taxonomy 1874; 8 images"
+ },
+ {
+  "date": "2027-01-01",
+  "platform": "gumroad",
+  "id": "PsOuhSMvtdJpQTVh1iNUew==",
+  "short_url": "https://korichii.gumroad.com/l/zkvzi",
+  "price": 12.99,
+  "title_hint": "Tax Return Review Checklist Kit - Second Reviewer Checklists, Corrections Log and Excel Tracker"
+ },
+ {
+  "date": "2027-01-01",
+  "feedback": {
+   "yesterday_listing": 4652453001,
+   "yesterday_views": 0,
+   "yesterday_favs": 0,
+   "newest_5": {
+    "4652453001": "0v/0f",
+    "4651686941": "0v/0f",
+    "4650883807": "3v/0f",
+    "4650682462": "3v/0f (other process, ICU sheets)",
+    "4650106195": "1v/0f"
+   },
+   "traction": "4647643327 Tax Preparer Due Diligence Kit SOLD AGAIN 01-01 07:43 UTC at 4 views ($10.99 full price) - 2 sales in 2 days; tax-pro compliance/quality kits are the best line now. 4611072459 Medicaid planning 21v. Another process published 'German date night tickets' 4652934399 on 12-31.",
+   "sales_24h": "YES - Etsy receipt 4298942147 (Austin, Tax Preparer Due Diligence Kit, $10.99). Receipt 4298011720 (Jarden) was 28.8h old, already reported 12-31. Gumroad /v2/sales empty. Arabic message + thank-you text sent via SendUserMessage + push notification.",
+   "keywords_checked": {
+    "tax return review checklist": "11 results; comps 106v/5fav $4.99 (60066837 file audit checklist, 2 PDFs only), 70v/4fav $30 (36813993 compliance handbook), rest 0-13v; median of priced comps $10.99 - qualified (chosen, fewest results)",
+    "tax preparer review checklist": "24 results; 106v (60066837), 75v $5 (54712514 toolkit), 70v (36813993), 53v $14.99 (68977069 DD notes), 50v/2fav $19.96 (64317034) - qualifies, folded into title",
+    "tax office quality control": "4 results, all 0-2v - fails",
+    "tax preparer training manual": "17 results; 229v (51660905, office handbook = ours 12-30 angle), 70v, 63v, 59v, 51v - qualifies but close to our office manual - skip",
+    "cp2000 response": "13 results; 178v + 136v (same as 12-31 'irs notice response') - sibling of penalty kit; possible future with CP2000 workbook angle",
+    "tax preparer invoice template": "37 results; 1407v/57fav $8 contract bundle (49679331), 586v, 347v, 1313v - mostly contract/CRM bundles - possible future 'tax preparation contract'",
+    "tax preparer onboarding": "84 results; crowded with intake kits (2693v, 1891v, 3651v old) - skip",
+    "tax client document checklist": "135 flooded with new copies",
+    "schedule c worksheet": "238 flooded, max 44v",
+    "rental property tax worksheet": "129 flooded, max 103v"
+   },
+   "facts_verified": "irs.gov Form 8879 (search 2027-01-01): ERO keeps the signed 8879 and does not send it to the IRS unless requested; taxpayer signs before the return is transmitted. Product contains no year-specific numbers."
+  },
+  "rewrites": [
+   {
+    "listing_id": 4621601378,
+    "keyword": "medical bill dispute letter",
+    "total_results": 129,
+    "note": "Oldest never-rewritten money-paperwork listing (2026-11-20, 2 views). Viewed comps lead with 'Medical Bill Dispute Letter' (2927v HIPAA letter, 153v rights guide, 100v negotiation letters, 62v negotiation kit) and use itemized bill request, charity care, no surprises act, reduce medical debt.",
+    "old_title": "Hospital Bill Negotiation Kit, Medical Bill Dispute Letters, Medical Bill Tracker Spreadsheet, Charity Care Application, Medicare Bill Help",
+    "new_title": "Medical Bill Dispute Letter Templates, Hospital Bill Negotiation Kit, Itemized Bill Request, Charity Care Letter, Medical Bill Tracker",
+    "new_tags": "medical bill dispute,bill dispute letter,hospital bill help,medical bill letter,negotiate med bill,itemized bill,charity care letter,medical debt help,reduce medical debt,no surprises act,medical bill tracker,eob tracker,payment plan letter"
+   }
+  ],
+  "failures": [
+   "Make toolbox tools s99022xx / s10098552 not exposed as named tools - used Make scenario_run with the same ids (worked)",
+   "Gemini not used (optional)"
+  ]
  }
 ]
